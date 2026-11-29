@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-11-29T16:38:53+08:00",
+  "capturedAt": "2026-11-30T01:41:41+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -59,31 +59,6 @@
       "key": "多地景区密集免票",
       "firstSeen": "2026-11-24T13:55:18+08:00",
       "lastSeen": "2026-11-24T13:55:18+08:00",
-      "isCurrent": false
-    },
-    {
-      "rank": 18,
-      "title": "四川一公园吊桥坠落 多人落水",
-      "metric": "627.8万",
-      "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%85%AC%E5%9B%AD%E5%90%8A%E6%A1%A5%E5%9D%A0%E8%90%BD%20%E5%A4%9A%E4%BA%BA%E8%90%BD%E6%B0%B4",
-      "platform": "百度",
-      "sourceUrl": "https://www.baidu.com/s?wd=%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%85%AC%E5%9B%AD%E5%90%8A%E6%A1%A5%E5%9D%A0%E8%90%BD+%E5%A4%9A%E4%BA%BA%E8%90%BD%E6%B0%B4",
-      "cities": [
-        "成都",
-        "德阳",
-        "眉山"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "目的地热点",
-      "why": "目的地讨论升温，可能带动周末及短途出行需求",
-      "score": 83,
-      "platforms": [
-        "百度"
-      ],
-      "key": "四川一公园吊桥坠落多人落水",
-      "firstSeen": "2026-11-22T19:05:53+08:00",
-      "lastSeen": "2026-11-22T19:05:53+08:00",
       "isCurrent": false
     },
     {
@@ -464,31 +439,6 @@
         "isCurrent": false
       },
       {
-        "rank": 18,
-        "title": "四川一公园吊桥坠落 多人落水",
-        "metric": "627.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%85%AC%E5%9B%AD%E5%90%8A%E6%A1%A5%E5%9D%A0%E8%90%BD%20%E5%A4%9A%E4%BA%BA%E8%90%BD%E6%B0%B4",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%85%AC%E5%9B%AD%E5%90%8A%E6%A1%A5%E5%9D%A0%E8%90%BD+%E5%A4%9A%E4%BA%BA%E8%90%BD%E6%B0%B4",
-        "cities": [
-          "成都",
-          "德阳",
-          "眉山"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "目的地热点",
-        "why": "目的地讨论升温，可能带动周末及短途出行需求",
-        "score": 83,
-        "platforms": [
-          "百度"
-        ],
-        "key": "四川一公园吊桥坠落多人落水",
-        "firstSeen": "2026-11-22T19:05:53+08:00",
-        "lastSeen": "2026-11-22T19:05:53+08:00",
-        "isCurrent": false
-      },
-      {
         "rank": 27,
         "title": "孙颖莎王曼昱在成都公园打球",
         "metric": "543.2万",
@@ -544,31 +494,6 @@
         "firstSeen": "2026-11-24T13:55:18+08:00",
         "lastSeen": "2026-11-24T13:55:18+08:00",
         "isCurrent": false
-      },
-      {
-        "rank": 18,
-        "title": "四川一公园吊桥坠落 多人落水",
-        "metric": "627.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%85%AC%E5%9B%AD%E5%90%8A%E6%A1%A5%E5%9D%A0%E8%90%BD%20%E5%A4%9A%E4%BA%BA%E8%90%BD%E6%B0%B4",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%85%AC%E5%9B%AD%E5%90%8A%E6%A1%A5%E5%9D%A0%E8%90%BD+%E5%A4%9A%E4%BA%BA%E8%90%BD%E6%B0%B4",
-        "cities": [
-          "成都",
-          "德阳",
-          "眉山"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "目的地热点",
-        "why": "目的地讨论升温，可能带动周末及短途出行需求",
-        "score": 83,
-        "platforms": [
-          "百度"
-        ],
-        "key": "四川一公园吊桥坠落多人落水",
-        "firstSeen": "2026-11-22T19:05:53+08:00",
-        "lastSeen": "2026-11-22T19:05:53+08:00",
-        "isCurrent": false
       }
     ],
     "眉山": [
@@ -602,31 +527,6 @@
         "key": "多地景区密集免票",
         "firstSeen": "2026-11-24T13:55:18+08:00",
         "lastSeen": "2026-11-24T13:55:18+08:00",
-        "isCurrent": false
-      },
-      {
-        "rank": 18,
-        "title": "四川一公园吊桥坠落 多人落水",
-        "metric": "627.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%85%AC%E5%9B%AD%E5%90%8A%E6%A1%A5%E5%9D%A0%E8%90%BD%20%E5%A4%9A%E4%BA%BA%E8%90%BD%E6%B0%B4",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%9B%9B%E5%B7%9D%E4%B8%80%E5%85%AC%E5%9B%AD%E5%90%8A%E6%A1%A5%E5%9D%A0%E8%90%BD+%E5%A4%9A%E4%BA%BA%E8%90%BD%E6%B0%B4",
-        "cities": [
-          "成都",
-          "德阳",
-          "眉山"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "目的地热点",
-        "why": "目的地讨论升温，可能带动周末及短途出行需求",
-        "score": 83,
-        "platforms": [
-          "百度"
-        ],
-        "key": "四川一公园吊桥坠落多人落水",
-        "firstSeen": "2026-11-22T19:05:53+08:00",
-        "lastSeen": "2026-11-22T19:05:53+08:00",
         "isCurrent": false
       }
     ],

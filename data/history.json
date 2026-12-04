@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:20:08+08:00",
+  "updatedAt": "2026-12-04T15:47:52+08:00",
   "items": [
     {
       "rank": 40,
@@ -68,7 +68,7 @@
       "key": "金正恩访问天津夜游海河",
       "firstSeen": "2026-12-03T19:20:08+08:00",
       "lastSeen": "2026-12-03T19:20:08+08:00",
-      "isCurrent": true
+      "isCurrent": false
     },
     {
       "rank": 40,
@@ -91,7 +91,7 @@
       "key": "北京交通大学原校长余祖俊被查",
       "firstSeen": "2026-12-03T19:20:08+08:00",
       "lastSeen": "2026-12-03T19:20:08+08:00",
-      "isCurrent": true
+      "isCurrent": false
     }
   ]
 }

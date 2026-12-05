@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-06T01:04:06+08:00",
+  "capturedAt": "2026-12-06T07:09:24+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -7,24 +7,7 @@
       "source": "抖音",
       "list": "热点榜",
       "nodeId": "223",
-      "items": [
-        {
-          "rank": 50,
-          "title": "ONER北京演唱会",
-          "metric": "768.8万",
-          "url": "https://www.baidu.com/s?wd=ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "platform": "抖音",
-          "sourceUrl": "https://www.douyin.com/search/ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "cities": [
-            "北京"
-          ],
-          "destination": "",
-          "route": "",
-          "type": "活动客流",
-          "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-          "score": 51
-        }
-      ]
+      "items": []
     },
     {
       "source": "微博",
@@ -46,29 +29,6 @@
     }
   ],
   "insights": [
-    {
-      "rank": 50,
-      "title": "ONER北京演唱会",
-      "metric": "768.8万",
-      "url": "https://www.baidu.com/s?wd=ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "platform": "抖音",
-      "sourceUrl": "https://www.douyin.com/search/ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "cities": [
-        "北京"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "活动客流",
-      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-      "score": 51,
-      "platforms": [
-        "抖音"
-      ],
-      "key": "ONER北京演唱会",
-      "firstSeen": "2026-12-06T01:04:06+08:00",
-      "lastSeen": "2026-12-06T01:04:06+08:00",
-      "isCurrent": true
-    },
     {
       "rank": 32,
       "title": "王嘉尔重庆演唱会",
@@ -139,12 +99,12 @@
       "isCurrent": false
     },
     {
-      "rank": 40,
-      "title": "侯明昊北京演唱会",
-      "metric": "768.7万",
-      "url": "https://www.baidu.com/s?wd=%E4%BE%AF%E6%98%8E%E6%98%8A%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "rank": 50,
+      "title": "ONER北京演唱会",
+      "metric": "768.8万",
+      "url": "https://www.baidu.com/s?wd=ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
       "platform": "抖音",
-      "sourceUrl": "https://www.douyin.com/search/%E4%BE%AF%E6%98%8E%E6%98%8A%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "sourceUrl": "https://www.douyin.com/search/ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
       "cities": [
         "北京"
       ],
@@ -152,41 +112,18 @@
       "route": "",
       "type": "活动客流",
       "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-      "score": 61,
+      "score": 51,
       "platforms": [
         "抖音"
       ],
-      "key": "侯明昊北京演唱会",
-      "firstSeen": "2026-11-28T02:51:05+08:00",
-      "lastSeen": "2026-11-29T02:50:40+08:00",
+      "key": "ONER北京演唱会",
+      "firstSeen": "2026-12-06T01:04:06+08:00",
+      "lastSeen": "2026-12-06T01:04:06+08:00",
       "isCurrent": false
     }
   ],
   "citySignals": {
     "北京": [
-      {
-        "rank": 50,
-        "title": "ONER北京演唱会",
-        "metric": "768.8万",
-        "url": "https://www.baidu.com/s?wd=ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 51,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "ONER北京演唱会",
-        "firstSeen": "2026-12-06T01:04:06+08:00",
-        "lastSeen": "2026-12-06T01:04:06+08:00",
-        "isCurrent": true
-      },
       {
         "rank": 40,
         "title": "北京交通大学原校长余祖俊被查",
@@ -211,12 +148,12 @@
         "isCurrent": false
       },
       {
-        "rank": 40,
-        "title": "侯明昊北京演唱会",
-        "metric": "768.7万",
-        "url": "https://www.baidu.com/s?wd=%E4%BE%AF%E6%98%8E%E6%98%8A%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "rank": 50,
+        "title": "ONER北京演唱会",
+        "metric": "768.8万",
+        "url": "https://www.baidu.com/s?wd=ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
         "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E4%BE%AF%E6%98%8E%E6%98%8A%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "sourceUrl": "https://www.douyin.com/search/ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
         "cities": [
           "北京"
         ],
@@ -224,13 +161,13 @@
         "route": "",
         "type": "活动客流",
         "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 61,
+        "score": 51,
         "platforms": [
           "抖音"
         ],
-        "key": "侯明昊北京演唱会",
-        "firstSeen": "2026-11-28T02:51:05+08:00",
-        "lastSeen": "2026-11-29T02:50:40+08:00",
+        "key": "ONER北京演唱会",
+        "firstSeen": "2026-12-06T01:04:06+08:00",
+        "lastSeen": "2026-12-06T01:04:06+08:00",
         "isCurrent": false
       }
     ],

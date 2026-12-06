@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-06T15:16:24+08:00",
+  "capturedAt": "2026-12-07T00:58:58+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -7,24 +7,7 @@
       "source": "抖音",
       "list": "热点榜",
       "nodeId": "223",
-      "items": [
-        {
-          "rank": 7,
-          "title": "北京傍晚至夜间降雪将变大",
-          "metric": "933.8万",
-          "url": "https://www.baidu.com/s?wd=%E5%8C%97%E4%BA%AC%E5%82%8D%E6%99%9A%E8%87%B3%E5%A4%9C%E9%97%B4%E9%99%8D%E9%9B%AA%E5%B0%86%E5%8F%98%E5%A4%A7",
-          "platform": "抖音",
-          "sourceUrl": "https://www.douyin.com/search/%E5%8C%97%E4%BA%AC%E5%82%8D%E6%99%9A%E8%87%B3%E5%A4%9C%E9%97%B4%E9%99%8D%E9%9B%AA%E5%B0%86%E5%8F%98%E5%A4%A7",
-          "cities": [
-            "北京"
-          ],
-          "destination": "",
-          "route": "",
-          "type": "天气窗口",
-          "why": "天气变化会影响目的地选择、道路条件和户外活动",
-          "score": 94
-        }
-      ]
+      "items": []
     },
     {
       "source": "微博",
@@ -67,7 +50,7 @@
       "key": "北京傍晚至夜间降雪将变大",
       "firstSeen": "2026-12-06T15:16:24+08:00",
       "lastSeen": "2026-12-06T15:16:24+08:00",
-      "isCurrent": true
+      "isCurrent": false
     },
     {
       "rank": 34,
@@ -162,7 +145,7 @@
         "key": "北京傍晚至夜间降雪将变大",
         "firstSeen": "2026-12-06T15:16:24+08:00",
         "lastSeen": "2026-12-06T15:16:24+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 40,

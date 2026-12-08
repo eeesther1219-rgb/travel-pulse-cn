@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-08T05:44:18+08:00",
+  "capturedAt": "2026-12-08T15:34:55+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -19,33 +19,7 @@
       "source": "百度",
       "list": "实时热点",
       "nodeId": "2",
-      "items": [
-        {
-          "rank": 4,
-          "title": "多地迎“雪假” 学生怎么过",
-          "metric": "761.79万",
-          "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87",
-          "platform": "百度",
-          "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
-          "cities": [
-            "北京",
-            "廊坊",
-            "天津",
-            "沧州",
-            "邯郸",
-            "张家口",
-            "成都",
-            "德阳",
-            "眉山",
-            "重庆"
-          ],
-          "destination": "",
-          "route": "",
-          "type": "假期窗口",
-          "why": "放假安排可能提前释放家庭短途游和周边游需求",
-          "score": 97
-        }
-      ]
+      "items": []
     },
     {
       "source": "夸克",
@@ -85,7 +59,7 @@
       "key": "多地迎雪假学生怎么过",
       "firstSeen": "2026-12-08T05:44:18+08:00",
       "lastSeen": "2026-12-08T05:44:18+08:00",
-      "isCurrent": true
+      "isCurrent": false
     },
     {
       "rank": 7,
@@ -212,7 +186,7 @@
         "key": "多地迎雪假学生怎么过",
         "firstSeen": "2026-12-08T05:44:18+08:00",
         "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 7,
@@ -315,7 +289,7 @@
         "key": "多地迎雪假学生怎么过",
         "firstSeen": "2026-12-08T05:44:18+08:00",
         "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": true
+        "isCurrent": false
       }
     ],
     "天津": [
@@ -349,7 +323,7 @@
         "key": "多地迎雪假学生怎么过",
         "firstSeen": "2026-12-08T05:44:18+08:00",
         "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 34,
@@ -406,7 +380,7 @@
         "key": "多地迎雪假学生怎么过",
         "firstSeen": "2026-12-08T05:44:18+08:00",
         "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": true
+        "isCurrent": false
       }
     ],
     "邯郸": [
@@ -440,7 +414,7 @@
         "key": "多地迎雪假学生怎么过",
         "firstSeen": "2026-12-08T05:44:18+08:00",
         "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": true
+        "isCurrent": false
       }
     ],
     "张家口": [
@@ -474,7 +448,7 @@
         "key": "多地迎雪假学生怎么过",
         "firstSeen": "2026-12-08T05:44:18+08:00",
         "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": true
+        "isCurrent": false
       }
     ],
     "成都": [
@@ -508,7 +482,7 @@
         "key": "多地迎雪假学生怎么过",
         "firstSeen": "2026-12-08T05:44:18+08:00",
         "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": true
+        "isCurrent": false
       }
     ],
     "德阳": [
@@ -542,7 +516,7 @@
         "key": "多地迎雪假学生怎么过",
         "firstSeen": "2026-12-08T05:44:18+08:00",
         "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": true
+        "isCurrent": false
       }
     ],
     "眉山": [
@@ -576,7 +550,7 @@
         "key": "多地迎雪假学生怎么过",
         "firstSeen": "2026-12-08T05:44:18+08:00",
         "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": true
+        "isCurrent": false
       }
     ],
     "重庆": [
@@ -610,7 +584,7 @@
         "key": "多地迎雪假学生怎么过",
         "firstSeen": "2026-12-08T05:44:18+08:00",
         "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": true
+        "isCurrent": false
       }
     ]
   }

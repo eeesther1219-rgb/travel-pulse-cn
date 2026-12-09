@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-09T13:33:46+08:00",
+  "capturedAt": "2026-12-10T04:38:09+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -25,10 +25,68 @@
       "source": "夸克",
       "list": "热搜榜",
       "nodeId": "140",
-      "items": []
+      "items": [
+        {
+          "rank": 27,
+          "title": "全国铁路28日起实行新的列车运行图",
+          "metric": "185.0万",
+          "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+          "platform": "夸克",
+          "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+          "cities": [
+            "北京",
+            "廊坊",
+            "天津",
+            "沧州",
+            "邯郸",
+            "张家口",
+            "成都",
+            "德阳",
+            "眉山",
+            "重庆"
+          ],
+          "destination": "",
+          "route": "",
+          "type": "交通变化",
+          "why": "交通变化会影响跨城出行计划",
+          "score": 74
+        }
+      ]
     }
   ],
   "insights": [
+    {
+      "rank": 27,
+      "title": "全国铁路28日起实行新的列车运行图",
+      "metric": "185.0万",
+      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+      "platform": "夸克",
+      "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+      "cities": [
+        "北京",
+        "廊坊",
+        "天津",
+        "沧州",
+        "邯郸",
+        "张家口",
+        "成都",
+        "德阳",
+        "眉山",
+        "重庆"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "交通变化",
+      "why": "交通变化会影响跨城出行计划",
+      "score": 74,
+      "platforms": [
+        "夸克"
+      ],
+      "key": "全国铁路28日起实行新的列车运行图",
+      "firstSeen": "2026-12-10T04:38:09+08:00",
+      "lastSeen": "2026-12-10T04:38:09+08:00",
+      "isCurrent": true
+    },
     {
       "rank": 4,
       "title": "多地迎“雪假” 学生怎么过",
@@ -157,6 +215,38 @@
   "citySignals": {
     "北京": [
       {
+        "rank": 27,
+        "title": "全国铁路28日起实行新的列车运行图",
+        "metric": "185.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "交通变化",
+        "why": "交通变化会影响跨城出行计划",
+        "score": 74,
+        "platforms": [
+          "夸克"
+        ],
+        "key": "全国铁路28日起实行新的列车运行图",
+        "firstSeen": "2026-12-10T04:38:09+08:00",
+        "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",
         "metric": "761.79万",
@@ -260,6 +350,38 @@
     ],
     "廊坊": [
       {
+        "rank": 27,
+        "title": "全国铁路28日起实行新的列车运行图",
+        "metric": "185.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "交通变化",
+        "why": "交通变化会影响跨城出行计划",
+        "score": 74,
+        "platforms": [
+          "夸克"
+        ],
+        "key": "全国铁路28日起实行新的列车运行图",
+        "firstSeen": "2026-12-10T04:38:09+08:00",
+        "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",
         "metric": "761.79万",
@@ -293,6 +415,38 @@
       }
     ],
     "天津": [
+      {
+        "rank": 27,
+        "title": "全国铁路28日起实行新的列车运行图",
+        "metric": "185.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "交通变化",
+        "why": "交通变化会影响跨城出行计划",
+        "score": 74,
+        "platforms": [
+          "夸克"
+        ],
+        "key": "全国铁路28日起实行新的列车运行图",
+        "firstSeen": "2026-12-10T04:38:09+08:00",
+        "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",
@@ -351,6 +505,38 @@
     ],
     "沧州": [
       {
+        "rank": 27,
+        "title": "全国铁路28日起实行新的列车运行图",
+        "metric": "185.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "交通变化",
+        "why": "交通变化会影响跨城出行计划",
+        "score": 74,
+        "platforms": [
+          "夸克"
+        ],
+        "key": "全国铁路28日起实行新的列车运行图",
+        "firstSeen": "2026-12-10T04:38:09+08:00",
+        "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",
         "metric": "761.79万",
@@ -384,6 +570,38 @@
       }
     ],
     "邯郸": [
+      {
+        "rank": 27,
+        "title": "全国铁路28日起实行新的列车运行图",
+        "metric": "185.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "交通变化",
+        "why": "交通变化会影响跨城出行计划",
+        "score": 74,
+        "platforms": [
+          "夸克"
+        ],
+        "key": "全国铁路28日起实行新的列车运行图",
+        "firstSeen": "2026-12-10T04:38:09+08:00",
+        "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",
@@ -419,6 +637,38 @@
     ],
     "张家口": [
       {
+        "rank": 27,
+        "title": "全国铁路28日起实行新的列车运行图",
+        "metric": "185.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "交通变化",
+        "why": "交通变化会影响跨城出行计划",
+        "score": 74,
+        "platforms": [
+          "夸克"
+        ],
+        "key": "全国铁路28日起实行新的列车运行图",
+        "firstSeen": "2026-12-10T04:38:09+08:00",
+        "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",
         "metric": "761.79万",
@@ -452,6 +702,38 @@
       }
     ],
     "成都": [
+      {
+        "rank": 27,
+        "title": "全国铁路28日起实行新的列车运行图",
+        "metric": "185.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "交通变化",
+        "why": "交通变化会影响跨城出行计划",
+        "score": 74,
+        "platforms": [
+          "夸克"
+        ],
+        "key": "全国铁路28日起实行新的列车运行图",
+        "firstSeen": "2026-12-10T04:38:09+08:00",
+        "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",
@@ -487,6 +769,38 @@
     ],
     "德阳": [
       {
+        "rank": 27,
+        "title": "全国铁路28日起实行新的列车运行图",
+        "metric": "185.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "交通变化",
+        "why": "交通变化会影响跨城出行计划",
+        "score": 74,
+        "platforms": [
+          "夸克"
+        ],
+        "key": "全国铁路28日起实行新的列车运行图",
+        "firstSeen": "2026-12-10T04:38:09+08:00",
+        "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",
         "metric": "761.79万",
@@ -521,6 +835,38 @@
     ],
     "眉山": [
       {
+        "rank": 27,
+        "title": "全国铁路28日起实行新的列车运行图",
+        "metric": "185.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "交通变化",
+        "why": "交通变化会影响跨城出行计划",
+        "score": 74,
+        "platforms": [
+          "夸克"
+        ],
+        "key": "全国铁路28日起实行新的列车运行图",
+        "firstSeen": "2026-12-10T04:38:09+08:00",
+        "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",
         "metric": "761.79万",
@@ -554,6 +900,38 @@
       }
     ],
     "重庆": [
+      {
+        "rank": 27,
+        "title": "全国铁路28日起实行新的列车运行图",
+        "metric": "185.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E7%9A%84%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "交通变化",
+        "why": "交通变化会影响跨城出行计划",
+        "score": 74,
+        "platforms": [
+          "夸克"
+        ],
+        "key": "全国铁路28日起实行新的列车运行图",
+        "firstSeen": "2026-12-10T04:38:09+08:00",
+        "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",

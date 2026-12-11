@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-11T11:17:50+08:00",
+  "capturedAt": "2026-12-12T04:43:05+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -7,7 +7,24 @@
       "source": "抖音",
       "list": "热点榜",
       "nodeId": "223",
-      "items": []
+      "items": [
+        {
+          "rank": 45,
+          "title": "王嘉尔成都演唱会",
+          "metric": "774.6万",
+          "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "platform": "抖音",
+          "sourceUrl": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "cities": [
+            "成都"
+          ],
+          "destination": "",
+          "route": "",
+          "type": "活动客流",
+          "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+          "score": 56
+        }
+      ]
     },
     {
       "source": "微博",
@@ -29,6 +46,29 @@
     }
   ],
   "insights": [
+    {
+      "rank": 45,
+      "title": "王嘉尔成都演唱会",
+      "metric": "774.6万",
+      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "platform": "抖音",
+      "sourceUrl": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "cities": [
+        "成都"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "活动客流",
+      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+      "score": 56,
+      "platforms": [
+        "抖音"
+      ],
+      "key": "王嘉尔成都演唱会",
+      "firstSeen": "2026-12-12T04:43:05+08:00",
+      "lastSeen": "2026-12-12T04:43:05+08:00",
+      "isCurrent": true
+    },
     {
       "rank": 4,
       "title": "多地迎“雪假” 学生怎么过",
@@ -584,6 +624,29 @@
       }
     ],
     "成都": [
+      {
+        "rank": 45,
+        "title": "王嘉尔成都演唱会",
+        "metric": "774.6万",
+        "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "成都"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 56,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "王嘉尔成都演唱会",
+        "firstSeen": "2026-12-12T04:43:05+08:00",
+        "lastSeen": "2026-12-12T04:43:05+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:43:05+08:00",
+  "updatedAt": "2026-12-12T18:58:34+08:00",
   "items": [
     {
       "rank": 50,
@@ -132,6 +132,29 @@
       "key": "王嘉尔成都演唱会",
       "firstSeen": "2026-12-12T04:43:05+08:00",
       "lastSeen": "2026-12-12T04:43:05+08:00",
+      "isCurrent": false
+    },
+    {
+      "rank": 8,
+      "title": "周兴哲北京演唱会",
+      "metric": "32万",
+      "url": "https://www.baidu.com/s?wd=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "platform": "微博",
+      "sourceUrl": "https://s.weibo.com/weibo?q=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "cities": [
+        "北京"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "活动客流",
+      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+      "score": 93,
+      "platforms": [
+        "微博"
+      ],
+      "key": "周兴哲北京演唱会",
+      "firstSeen": "2026-12-12T18:58:34+08:00",
+      "lastSeen": "2026-12-12T18:58:34+08:00",
       "isCurrent": true
     }
   ]

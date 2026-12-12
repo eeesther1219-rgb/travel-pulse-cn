@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-12T04:43:05+08:00",
+  "capturedAt": "2026-12-12T18:58:34+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -7,30 +7,30 @@
       "source": "抖音",
       "list": "热点榜",
       "nodeId": "223",
-      "items": [
-        {
-          "rank": 45,
-          "title": "王嘉尔成都演唱会",
-          "metric": "774.6万",
-          "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "platform": "抖音",
-          "sourceUrl": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "cities": [
-            "成都"
-          ],
-          "destination": "",
-          "route": "",
-          "type": "活动客流",
-          "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-          "score": 56
-        }
-      ]
+      "items": []
     },
     {
       "source": "微博",
       "list": "热搜榜",
       "nodeId": "1",
-      "items": []
+      "items": [
+        {
+          "rank": 8,
+          "title": "周兴哲北京演唱会",
+          "metric": "32万",
+          "url": "https://www.baidu.com/s?wd=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "platform": "微博",
+          "sourceUrl": "https://s.weibo.com/weibo?q=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+          "cities": [
+            "北京"
+          ],
+          "destination": "",
+          "route": "",
+          "type": "活动客流",
+          "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+          "score": 93
+        }
+      ]
     },
     {
       "source": "百度",
@@ -47,26 +47,26 @@
   ],
   "insights": [
     {
-      "rank": 45,
-      "title": "王嘉尔成都演唱会",
-      "metric": "774.6万",
-      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "platform": "抖音",
-      "sourceUrl": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "rank": 8,
+      "title": "周兴哲北京演唱会",
+      "metric": "32万",
+      "url": "https://www.baidu.com/s?wd=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "platform": "微博",
+      "sourceUrl": "https://s.weibo.com/weibo?q=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
       "cities": [
-        "成都"
+        "北京"
       ],
       "destination": "",
       "route": "",
       "type": "活动客流",
       "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-      "score": 56,
+      "score": 93,
       "platforms": [
-        "抖音"
+        "微博"
       ],
-      "key": "王嘉尔成都演唱会",
-      "firstSeen": "2026-12-12T04:43:05+08:00",
-      "lastSeen": "2026-12-12T04:43:05+08:00",
+      "key": "周兴哲北京演唱会",
+      "firstSeen": "2026-12-12T18:58:34+08:00",
+      "lastSeen": "2026-12-12T18:58:34+08:00",
       "isCurrent": true
     },
     {
@@ -157,6 +157,29 @@
       "isCurrent": false
     },
     {
+      "rank": 45,
+      "title": "王嘉尔成都演唱会",
+      "metric": "774.6万",
+      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "platform": "抖音",
+      "sourceUrl": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "cities": [
+        "成都"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "活动客流",
+      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+      "score": 56,
+      "platforms": [
+        "抖音"
+      ],
+      "key": "王嘉尔成都演唱会",
+      "firstSeen": "2026-12-12T04:43:05+08:00",
+      "lastSeen": "2026-12-12T04:43:05+08:00",
+      "isCurrent": false
+    },
+    {
       "rank": 50,
       "title": "ONER北京演唱会",
       "metric": "768.8万",
@@ -182,6 +205,29 @@
   ],
   "citySignals": {
     "北京": [
+      {
+        "rank": 8,
+        "title": "周兴哲北京演唱会",
+        "metric": "32万",
+        "url": "https://www.baidu.com/s?wd=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "微博",
+        "sourceUrl": "https://s.weibo.com/weibo?q=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 93,
+        "platforms": [
+          "微博"
+        ],
+        "key": "周兴哲北京演唱会",
+        "firstSeen": "2026-12-12T18:58:34+08:00",
+        "lastSeen": "2026-12-12T18:58:34+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",
@@ -625,29 +671,6 @@
     ],
     "成都": [
       {
-        "rank": 45,
-        "title": "王嘉尔成都演唱会",
-        "metric": "774.6万",
-        "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "成都"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 56,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "王嘉尔成都演唱会",
-        "firstSeen": "2026-12-12T04:43:05+08:00",
-        "lastSeen": "2026-12-12T04:43:05+08:00",
-        "isCurrent": true
-      },
-      {
         "rank": 4,
         "title": "多地迎“雪假” 学生怎么过",
         "metric": "761.79万",
@@ -709,6 +732,29 @@
         "key": "全国铁路28日起实行新的列车运行图",
         "firstSeen": "2026-12-10T04:38:09+08:00",
         "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 45,
+        "title": "王嘉尔成都演唱会",
+        "metric": "774.6万",
+        "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "成都"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 56,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "王嘉尔成都演唱会",
+        "firstSeen": "2026-12-12T04:43:05+08:00",
+        "lastSeen": "2026-12-12T04:43:05+08:00",
         "isCurrent": false
       }
     ],

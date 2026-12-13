@@ -1,29 +1,6 @@
 {
-  "updatedAt": "2026-12-12T18:58:34+08:00",
+  "updatedAt": "2026-12-13T10:45:27+08:00",
   "items": [
-    {
-      "rank": 50,
-      "title": "ONER北京演唱会",
-      "metric": "768.8万",
-      "url": "https://www.baidu.com/s?wd=ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "platform": "抖音",
-      "sourceUrl": "https://www.douyin.com/search/ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "cities": [
-        "北京"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "活动客流",
-      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-      "score": 51,
-      "platforms": [
-        "抖音"
-      ],
-      "key": "ONER北京演唱会",
-      "firstSeen": "2026-12-06T01:04:06+08:00",
-      "lastSeen": "2026-12-06T01:04:06+08:00",
-      "isCurrent": false
-    },
     {
       "rank": 7,
       "title": "北京傍晚至夜间降雪将变大",
@@ -155,6 +132,29 @@
       "key": "周兴哲北京演唱会",
       "firstSeen": "2026-12-12T18:58:34+08:00",
       "lastSeen": "2026-12-12T18:58:34+08:00",
+      "isCurrent": false
+    },
+    {
+      "rank": 17,
+      "title": "王嘉尔突发不适成都演唱会取消",
+      "metric": "866.3万",
+      "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E7%AA%81%E5%8F%91%E4%B8%8D%E9%80%82%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8F%96%E6%B6%88",
+      "platform": "抖音",
+      "sourceUrl": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E7%AA%81%E5%8F%91%E4%B8%8D%E9%80%82%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8F%96%E6%B6%88",
+      "cities": [
+        "成都"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "活动客流",
+      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+      "score": 84,
+      "platforms": [
+        "抖音"
+      ],
+      "key": "王嘉尔突发不适成都演唱会取消",
+      "firstSeen": "2026-12-13T10:45:27+08:00",
+      "lastSeen": "2026-12-13T10:45:27+08:00",
       "isCurrent": true
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-14T15:42:22+08:00",
+  "capturedAt": "2026-12-15T12:56:32+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -19,33 +19,7 @@
       "source": "百度",
       "list": "实时热点",
       "nodeId": "2",
-      "items": [
-        {
-          "rank": 45,
-          "title": "多地列车停运 降雪天气出行先查12306",
-          "metric": "371.69万",
-          "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
-          "platform": "百度",
-          "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
-          "cities": [
-            "北京",
-            "廊坊",
-            "天津",
-            "沧州",
-            "邯郸",
-            "张家口",
-            "成都",
-            "德阳",
-            "眉山",
-            "重庆"
-          ],
-          "destination": "",
-          "route": "",
-          "type": "天气窗口",
-          "why": "天气变化会影响目的地选择、道路条件和户外活动",
-          "score": 56
-        }
-      ]
+      "items": []
     },
     {
       "source": "夸克",
@@ -55,70 +29,6 @@
     }
   ],
   "insights": [
-    {
-      "rank": 45,
-      "title": "多地列车停运 降雪天气出行先查12306",
-      "metric": "371.69万",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
-      "platform": "百度",
-      "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
-      "cities": [
-        "北京",
-        "廊坊",
-        "天津",
-        "沧州",
-        "邯郸",
-        "张家口",
-        "成都",
-        "德阳",
-        "眉山",
-        "重庆"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "天气窗口",
-      "why": "天气变化会影响目的地选择、道路条件和户外活动",
-      "score": 56,
-      "platforms": [
-        "百度"
-      ],
-      "key": "多地列车停运降雪天气出行先查12306",
-      "firstSeen": "2026-12-14T15:42:22+08:00",
-      "lastSeen": "2026-12-14T15:42:22+08:00",
-      "isCurrent": true
-    },
-    {
-      "rank": 4,
-      "title": "多地迎“雪假” 学生怎么过",
-      "metric": "761.79万",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87",
-      "platform": "百度",
-      "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
-      "cities": [
-        "北京",
-        "廊坊",
-        "天津",
-        "沧州",
-        "邯郸",
-        "张家口",
-        "成都",
-        "德阳",
-        "眉山",
-        "重庆"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "假期窗口",
-      "why": "放假安排可能提前释放家庭短途游和周边游需求",
-      "score": 97,
-      "platforms": [
-        "百度"
-      ],
-      "key": "多地迎雪假学生怎么过",
-      "firstSeen": "2026-12-08T05:44:18+08:00",
-      "lastSeen": "2026-12-08T05:44:18+08:00",
-      "isCurrent": false
-    },
     {
       "rank": 8,
       "title": "周兴哲北京演唱会",
@@ -176,6 +86,38 @@
     },
     {
       "rank": 45,
+      "title": "多地列车停运 降雪天气出行先查12306",
+      "metric": "371.69万",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
+      "platform": "百度",
+      "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
+      "cities": [
+        "北京",
+        "廊坊",
+        "天津",
+        "沧州",
+        "邯郸",
+        "张家口",
+        "成都",
+        "德阳",
+        "眉山",
+        "重庆"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "天气窗口",
+      "why": "天气变化会影响目的地选择、道路条件和户外活动",
+      "score": 56,
+      "platforms": [
+        "百度"
+      ],
+      "key": "多地列车停运降雪天气出行先查12306",
+      "firstSeen": "2026-12-14T15:42:22+08:00",
+      "lastSeen": "2026-12-14T15:42:22+08:00",
+      "isCurrent": false
+    },
+    {
+      "rank": 45,
       "title": "王嘉尔突发不适成都演唱会取消",
       "metric": "768.3万",
       "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E5%98%89%E5%B0%94%E7%AA%81%E5%8F%91%E4%B8%8D%E9%80%82%E6%88%90%E9%83%BD%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8F%96%E6%B6%88",
@@ -223,70 +165,6 @@
   ],
   "citySignals": {
     "北京": [
-      {
-        "rank": 45,
-        "title": "多地列车停运 降雪天气出行先查12306",
-        "metric": "371.69万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "天气窗口",
-        "why": "天气变化会影响目的地选择、道路条件和户外活动",
-        "score": 56,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地列车停运降雪天气出行先查12306",
-        "firstSeen": "2026-12-14T15:42:22+08:00",
-        "lastSeen": "2026-12-14T15:42:22+08:00",
-        "isCurrent": true
-      },
-      {
-        "rank": 4,
-        "title": "多地迎“雪假” 学生怎么过",
-        "metric": "761.79万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 97,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地迎雪假学生怎么过",
-        "firstSeen": "2026-12-08T05:44:18+08:00",
-        "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": false
-      },
       {
         "rank": 8,
         "title": "周兴哲北京演唱会",
@@ -341,9 +219,7 @@
         "firstSeen": "2026-12-10T04:38:09+08:00",
         "lastSeen": "2026-12-10T04:38:09+08:00",
         "isCurrent": false
-      }
-    ],
-    "廊坊": [
+      },
       {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
@@ -374,40 +250,10 @@
         "key": "多地列车停运降雪天气出行先查12306",
         "firstSeen": "2026-12-14T15:42:22+08:00",
         "lastSeen": "2026-12-14T15:42:22+08:00",
-        "isCurrent": true
-      },
-      {
-        "rank": 4,
-        "title": "多地迎“雪假” 学生怎么过",
-        "metric": "761.79万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 97,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地迎雪假学生怎么过",
-        "firstSeen": "2026-12-08T05:44:18+08:00",
-        "lastSeen": "2026-12-08T05:44:18+08:00",
         "isCurrent": false
-      },
+      }
+    ],
+    "廊坊": [
       {
         "rank": 27,
         "title": "全国铁路28日起实行新的列车运行图",
@@ -438,75 +284,43 @@
         "key": "全国铁路28日起实行新的列车运行图",
         "firstSeen": "2026-12-10T04:38:09+08:00",
         "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 45,
+        "title": "多地列车停运 降雪天气出行先查12306",
+        "metric": "371.69万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 56,
+        "platforms": [
+          "百度"
+        ],
+        "key": "多地列车停运降雪天气出行先查12306",
+        "firstSeen": "2026-12-14T15:42:22+08:00",
+        "lastSeen": "2026-12-14T15:42:22+08:00",
         "isCurrent": false
       }
     ],
     "天津": [
       {
-        "rank": 45,
-        "title": "多地列车停运 降雪天气出行先查12306",
-        "metric": "371.69万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "天气窗口",
-        "why": "天气变化会影响目的地选择、道路条件和户外活动",
-        "score": 56,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地列车停运降雪天气出行先查12306",
-        "firstSeen": "2026-12-14T15:42:22+08:00",
-        "lastSeen": "2026-12-14T15:42:22+08:00",
-        "isCurrent": true
-      },
-      {
-        "rank": 4,
-        "title": "多地迎“雪假” 学生怎么过",
-        "metric": "761.79万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 97,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地迎雪假学生怎么过",
-        "firstSeen": "2026-12-08T05:44:18+08:00",
-        "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": false
-      },
-      {
         "rank": 27,
         "title": "全国铁路28日起实行新的列车运行图",
         "metric": "185.0万",
@@ -536,75 +350,43 @@
         "key": "全国铁路28日起实行新的列车运行图",
         "firstSeen": "2026-12-10T04:38:09+08:00",
         "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 45,
+        "title": "多地列车停运 降雪天气出行先查12306",
+        "metric": "371.69万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 56,
+        "platforms": [
+          "百度"
+        ],
+        "key": "多地列车停运降雪天气出行先查12306",
+        "firstSeen": "2026-12-14T15:42:22+08:00",
+        "lastSeen": "2026-12-14T15:42:22+08:00",
         "isCurrent": false
       }
     ],
     "沧州": [
       {
-        "rank": 45,
-        "title": "多地列车停运 降雪天气出行先查12306",
-        "metric": "371.69万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "天气窗口",
-        "why": "天气变化会影响目的地选择、道路条件和户外活动",
-        "score": 56,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地列车停运降雪天气出行先查12306",
-        "firstSeen": "2026-12-14T15:42:22+08:00",
-        "lastSeen": "2026-12-14T15:42:22+08:00",
-        "isCurrent": true
-      },
-      {
-        "rank": 4,
-        "title": "多地迎“雪假” 学生怎么过",
-        "metric": "761.79万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 97,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地迎雪假学生怎么过",
-        "firstSeen": "2026-12-08T05:44:18+08:00",
-        "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": false
-      },
-      {
         "rank": 27,
         "title": "全国铁路28日起实行新的列车运行图",
         "metric": "185.0万",
@@ -634,75 +416,43 @@
         "key": "全国铁路28日起实行新的列车运行图",
         "firstSeen": "2026-12-10T04:38:09+08:00",
         "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 45,
+        "title": "多地列车停运 降雪天气出行先查12306",
+        "metric": "371.69万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 56,
+        "platforms": [
+          "百度"
+        ],
+        "key": "多地列车停运降雪天气出行先查12306",
+        "firstSeen": "2026-12-14T15:42:22+08:00",
+        "lastSeen": "2026-12-14T15:42:22+08:00",
         "isCurrent": false
       }
     ],
     "邯郸": [
       {
-        "rank": 45,
-        "title": "多地列车停运 降雪天气出行先查12306",
-        "metric": "371.69万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "天气窗口",
-        "why": "天气变化会影响目的地选择、道路条件和户外活动",
-        "score": 56,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地列车停运降雪天气出行先查12306",
-        "firstSeen": "2026-12-14T15:42:22+08:00",
-        "lastSeen": "2026-12-14T15:42:22+08:00",
-        "isCurrent": true
-      },
-      {
-        "rank": 4,
-        "title": "多地迎“雪假” 学生怎么过",
-        "metric": "761.79万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 97,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地迎雪假学生怎么过",
-        "firstSeen": "2026-12-08T05:44:18+08:00",
-        "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": false
-      },
-      {
         "rank": 27,
         "title": "全国铁路28日起实行新的列车运行图",
         "metric": "185.0万",
@@ -732,75 +482,43 @@
         "key": "全国铁路28日起实行新的列车运行图",
         "firstSeen": "2026-12-10T04:38:09+08:00",
         "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 45,
+        "title": "多地列车停运 降雪天气出行先查12306",
+        "metric": "371.69万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 56,
+        "platforms": [
+          "百度"
+        ],
+        "key": "多地列车停运降雪天气出行先查12306",
+        "firstSeen": "2026-12-14T15:42:22+08:00",
+        "lastSeen": "2026-12-14T15:42:22+08:00",
         "isCurrent": false
       }
     ],
     "张家口": [
       {
-        "rank": 45,
-        "title": "多地列车停运 降雪天气出行先查12306",
-        "metric": "371.69万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "天气窗口",
-        "why": "天气变化会影响目的地选择、道路条件和户外活动",
-        "score": 56,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地列车停运降雪天气出行先查12306",
-        "firstSeen": "2026-12-14T15:42:22+08:00",
-        "lastSeen": "2026-12-14T15:42:22+08:00",
-        "isCurrent": true
-      },
-      {
-        "rank": 4,
-        "title": "多地迎“雪假” 学生怎么过",
-        "metric": "761.79万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 97,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地迎雪假学生怎么过",
-        "firstSeen": "2026-12-08T05:44:18+08:00",
-        "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": false
-      },
-      {
         "rank": 27,
         "title": "全国铁路28日起实行新的列车运行图",
         "metric": "185.0万",
@@ -830,75 +548,43 @@
         "key": "全国铁路28日起实行新的列车运行图",
         "firstSeen": "2026-12-10T04:38:09+08:00",
         "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 45,
+        "title": "多地列车停运 降雪天气出行先查12306",
+        "metric": "371.69万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 56,
+        "platforms": [
+          "百度"
+        ],
+        "key": "多地列车停运降雪天气出行先查12306",
+        "firstSeen": "2026-12-14T15:42:22+08:00",
+        "lastSeen": "2026-12-14T15:42:22+08:00",
         "isCurrent": false
       }
     ],
     "成都": [
       {
-        "rank": 45,
-        "title": "多地列车停运 降雪天气出行先查12306",
-        "metric": "371.69万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "天气窗口",
-        "why": "天气变化会影响目的地选择、道路条件和户外活动",
-        "score": 56,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地列车停运降雪天气出行先查12306",
-        "firstSeen": "2026-12-14T15:42:22+08:00",
-        "lastSeen": "2026-12-14T15:42:22+08:00",
-        "isCurrent": true
-      },
-      {
-        "rank": 4,
-        "title": "多地迎“雪假” 学生怎么过",
-        "metric": "761.79万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 97,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地迎雪假学生怎么过",
-        "firstSeen": "2026-12-08T05:44:18+08:00",
-        "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": false
-      },
-      {
         "rank": 27,
         "title": "全国铁路28日起实行新的列车运行图",
         "metric": "185.0万",
@@ -928,6 +614,38 @@
         "key": "全国铁路28日起实行新的列车运行图",
         "firstSeen": "2026-12-10T04:38:09+08:00",
         "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 45,
+        "title": "多地列车停运 降雪天气出行先查12306",
+        "metric": "371.69万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 56,
+        "platforms": [
+          "百度"
+        ],
+        "key": "多地列车停运降雪天气出行先查12306",
+        "firstSeen": "2026-12-14T15:42:22+08:00",
+        "lastSeen": "2026-12-14T15:42:22+08:00",
         "isCurrent": false
       },
       {
@@ -979,70 +697,6 @@
     ],
     "德阳": [
       {
-        "rank": 45,
-        "title": "多地列车停运 降雪天气出行先查12306",
-        "metric": "371.69万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "天气窗口",
-        "why": "天气变化会影响目的地选择、道路条件和户外活动",
-        "score": 56,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地列车停运降雪天气出行先查12306",
-        "firstSeen": "2026-12-14T15:42:22+08:00",
-        "lastSeen": "2026-12-14T15:42:22+08:00",
-        "isCurrent": true
-      },
-      {
-        "rank": 4,
-        "title": "多地迎“雪假” 学生怎么过",
-        "metric": "761.79万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 97,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地迎雪假学生怎么过",
-        "firstSeen": "2026-12-08T05:44:18+08:00",
-        "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": false
-      },
-      {
         "rank": 27,
         "title": "全国铁路28日起实行新的列车运行图",
         "metric": "185.0万",
@@ -1072,75 +726,43 @@
         "key": "全国铁路28日起实行新的列车运行图",
         "firstSeen": "2026-12-10T04:38:09+08:00",
         "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 45,
+        "title": "多地列车停运 降雪天气出行先查12306",
+        "metric": "371.69万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 56,
+        "platforms": [
+          "百度"
+        ],
+        "key": "多地列车停运降雪天气出行先查12306",
+        "firstSeen": "2026-12-14T15:42:22+08:00",
+        "lastSeen": "2026-12-14T15:42:22+08:00",
         "isCurrent": false
       }
     ],
     "眉山": [
       {
-        "rank": 45,
-        "title": "多地列车停运 降雪天气出行先查12306",
-        "metric": "371.69万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "天气窗口",
-        "why": "天气变化会影响目的地选择、道路条件和户外活动",
-        "score": 56,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地列车停运降雪天气出行先查12306",
-        "firstSeen": "2026-12-14T15:42:22+08:00",
-        "lastSeen": "2026-12-14T15:42:22+08:00",
-        "isCurrent": true
-      },
-      {
-        "rank": 4,
-        "title": "多地迎“雪假” 学生怎么过",
-        "metric": "761.79万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 97,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地迎雪假学生怎么过",
-        "firstSeen": "2026-12-08T05:44:18+08:00",
-        "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": false
-      },
-      {
         "rank": 27,
         "title": "全国铁路28日起实行新的列车运行图",
         "metric": "185.0万",
@@ -1170,75 +792,43 @@
         "key": "全国铁路28日起实行新的列车运行图",
         "firstSeen": "2026-12-10T04:38:09+08:00",
         "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 45,
+        "title": "多地列车停运 降雪天气出行先查12306",
+        "metric": "371.69万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 56,
+        "platforms": [
+          "百度"
+        ],
+        "key": "多地列车停运降雪天气出行先查12306",
+        "firstSeen": "2026-12-14T15:42:22+08:00",
+        "lastSeen": "2026-12-14T15:42:22+08:00",
         "isCurrent": false
       }
     ],
     "重庆": [
       {
-        "rank": 45,
-        "title": "多地列车停运 降雪天气出行先查12306",
-        "metric": "371.69万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "天气窗口",
-        "why": "天气变化会影响目的地选择、道路条件和户外活动",
-        "score": 56,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地列车停运降雪天气出行先查12306",
-        "firstSeen": "2026-12-14T15:42:22+08:00",
-        "lastSeen": "2026-12-14T15:42:22+08:00",
-        "isCurrent": true
-      },
-      {
-        "rank": 4,
-        "title": "多地迎“雪假” 学生怎么过",
-        "metric": "761.79万",
-        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87",
-        "platform": "百度",
-        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news&rsv_dl=fyb_news",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 97,
-        "platforms": [
-          "百度"
-        ],
-        "key": "多地迎雪假学生怎么过",
-        "firstSeen": "2026-12-08T05:44:18+08:00",
-        "lastSeen": "2026-12-08T05:44:18+08:00",
-        "isCurrent": false
-      },
-      {
         "rank": 27,
         "title": "全国铁路28日起实行新的列车运行图",
         "metric": "185.0万",
@@ -1268,6 +858,38 @@
         "key": "全国铁路28日起实行新的列车运行图",
         "firstSeen": "2026-12-10T04:38:09+08:00",
         "lastSeen": "2026-12-10T04:38:09+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 45,
+        "title": "多地列车停运 降雪天气出行先查12306",
+        "metric": "371.69万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 56,
+        "platforms": [
+          "百度"
+        ],
+        "key": "多地列车停运降雪天气出行先查12306",
+        "firstSeen": "2026-12-14T15:42:22+08:00",
+        "lastSeen": "2026-12-14T15:42:22+08:00",
         "isCurrent": false
       }
     ]

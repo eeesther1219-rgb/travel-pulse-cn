@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-17T17:37:19+08:00",
+  "capturedAt": "2026-12-18T00:27:32+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -7,24 +7,7 @@
       "source": "抖音",
       "list": "热点榜",
       "nodeId": "223",
-      "items": [
-        {
-          "rank": 37,
-          "title": "甲亢哥二次打卡重庆",
-          "metric": "825.5万",
-          "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
-          "platform": "抖音",
-          "sourceUrl": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
-          "cities": [
-            "重庆"
-          ],
-          "destination": "",
-          "route": "",
-          "type": "目的地热点",
-          "why": "目的地讨论升温，可能带动周末及短途出行需求",
-          "score": 64
-        }
-      ]
+      "items": []
     },
     {
       "source": "微博",
@@ -36,7 +19,33 @@
       "source": "百度",
       "list": "实时热点",
       "nodeId": "2",
-      "items": []
+      "items": [
+        {
+          "rank": 18,
+          "title": "考研当天多地大到暴雪",
+          "metric": "627.07万",
+          "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+          "platform": "百度",
+          "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+          "cities": [
+            "北京",
+            "廊坊",
+            "天津",
+            "沧州",
+            "邯郸",
+            "张家口",
+            "成都",
+            "德阳",
+            "眉山",
+            "重庆"
+          ],
+          "destination": "",
+          "route": "",
+          "type": "天气窗口",
+          "why": "天气变化会影响目的地选择、道路条件和户外活动",
+          "score": 83
+        }
+      ]
     },
     {
       "source": "夸克",
@@ -47,26 +56,35 @@
   ],
   "insights": [
     {
-      "rank": 37,
-      "title": "甲亢哥二次打卡重庆",
-      "metric": "825.5万",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
-      "platform": "抖音",
-      "sourceUrl": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
+      "rank": 18,
+      "title": "考研当天多地大到暴雪",
+      "metric": "627.07万",
+      "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+      "platform": "百度",
+      "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
       "cities": [
+        "北京",
+        "廊坊",
+        "天津",
+        "沧州",
+        "邯郸",
+        "张家口",
+        "成都",
+        "德阳",
+        "眉山",
         "重庆"
       ],
       "destination": "",
       "route": "",
-      "type": "目的地热点",
-      "why": "目的地讨论升温，可能带动周末及短途出行需求",
-      "score": 64,
+      "type": "天气窗口",
+      "why": "天气变化会影响目的地选择、道路条件和户外活动",
+      "score": 83,
       "platforms": [
-        "抖音"
+        "百度"
       ],
-      "key": "甲亢哥二次打卡重庆",
-      "firstSeen": "2026-12-17T05:39:03+08:00",
-      "lastSeen": "2026-12-17T17:37:19+08:00",
+      "key": "考研当天多地大到暴雪",
+      "firstSeen": "2026-12-18T00:27:32+08:00",
+      "lastSeen": "2026-12-18T00:27:32+08:00",
       "isCurrent": true
     },
     {
@@ -90,6 +108,29 @@
       "key": "周兴哲北京演唱会",
       "firstSeen": "2026-12-12T18:58:34+08:00",
       "lastSeen": "2026-12-12T18:58:34+08:00",
+      "isCurrent": false
+    },
+    {
+      "rank": 37,
+      "title": "甲亢哥二次打卡重庆",
+      "metric": "825.5万",
+      "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
+      "platform": "抖音",
+      "sourceUrl": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
+      "cities": [
+        "重庆"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "目的地热点",
+      "why": "目的地讨论升温，可能带动周末及短途出行需求",
+      "score": 64,
+      "platforms": [
+        "抖音"
+      ],
+      "key": "甲亢哥二次打卡重庆",
+      "firstSeen": "2026-12-17T05:39:03+08:00",
+      "lastSeen": "2026-12-17T17:37:19+08:00",
       "isCurrent": false
     },
     {
@@ -206,6 +247,38 @@
   "citySignals": {
     "北京": [
       {
+        "rank": 18,
+        "title": "考研当天多地大到暴雪",
+        "metric": "627.07万",
+        "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 83,
+        "platforms": [
+          "百度"
+        ],
+        "key": "考研当天多地大到暴雪",
+        "firstSeen": "2026-12-18T00:27:32+08:00",
+        "lastSeen": "2026-12-18T00:27:32+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 8,
         "title": "周兴哲北京演唱会",
         "metric": "32万",
@@ -295,6 +368,38 @@
     ],
     "廊坊": [
       {
+        "rank": 18,
+        "title": "考研当天多地大到暴雪",
+        "metric": "627.07万",
+        "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 83,
+        "platforms": [
+          "百度"
+        ],
+        "key": "考研当天多地大到暴雪",
+        "firstSeen": "2026-12-18T00:27:32+08:00",
+        "lastSeen": "2026-12-18T00:27:32+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
         "metric": "371.69万",
@@ -360,6 +465,38 @@
       }
     ],
     "天津": [
+      {
+        "rank": 18,
+        "title": "考研当天多地大到暴雪",
+        "metric": "627.07万",
+        "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 83,
+        "platforms": [
+          "百度"
+        ],
+        "key": "考研当天多地大到暴雪",
+        "firstSeen": "2026-12-18T00:27:32+08:00",
+        "lastSeen": "2026-12-18T00:27:32+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
@@ -427,6 +564,38 @@
     ],
     "沧州": [
       {
+        "rank": 18,
+        "title": "考研当天多地大到暴雪",
+        "metric": "627.07万",
+        "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 83,
+        "platforms": [
+          "百度"
+        ],
+        "key": "考研当天多地大到暴雪",
+        "firstSeen": "2026-12-18T00:27:32+08:00",
+        "lastSeen": "2026-12-18T00:27:32+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
         "metric": "371.69万",
@@ -492,6 +661,38 @@
       }
     ],
     "邯郸": [
+      {
+        "rank": 18,
+        "title": "考研当天多地大到暴雪",
+        "metric": "627.07万",
+        "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 83,
+        "platforms": [
+          "百度"
+        ],
+        "key": "考研当天多地大到暴雪",
+        "firstSeen": "2026-12-18T00:27:32+08:00",
+        "lastSeen": "2026-12-18T00:27:32+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
@@ -559,6 +760,38 @@
     ],
     "张家口": [
       {
+        "rank": 18,
+        "title": "考研当天多地大到暴雪",
+        "metric": "627.07万",
+        "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 83,
+        "platforms": [
+          "百度"
+        ],
+        "key": "考研当天多地大到暴雪",
+        "firstSeen": "2026-12-18T00:27:32+08:00",
+        "lastSeen": "2026-12-18T00:27:32+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
         "metric": "371.69万",
@@ -624,6 +857,38 @@
       }
     ],
     "成都": [
+      {
+        "rank": 18,
+        "title": "考研当天多地大到暴雪",
+        "metric": "627.07万",
+        "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 83,
+        "platforms": [
+          "百度"
+        ],
+        "key": "考研当天多地大到暴雪",
+        "firstSeen": "2026-12-18T00:27:32+08:00",
+        "lastSeen": "2026-12-18T00:27:32+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
@@ -737,6 +1002,38 @@
     ],
     "德阳": [
       {
+        "rank": 18,
+        "title": "考研当天多地大到暴雪",
+        "metric": "627.07万",
+        "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 83,
+        "platforms": [
+          "百度"
+        ],
+        "key": "考研当天多地大到暴雪",
+        "firstSeen": "2026-12-18T00:27:32+08:00",
+        "lastSeen": "2026-12-18T00:27:32+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
         "metric": "371.69万",
@@ -802,6 +1099,38 @@
       }
     ],
     "眉山": [
+      {
+        "rank": 18,
+        "title": "考研当天多地大到暴雪",
+        "metric": "627.07万",
+        "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 83,
+        "platforms": [
+          "百度"
+        ],
+        "key": "考研当天多地大到暴雪",
+        "firstSeen": "2026-12-18T00:27:32+08:00",
+        "lastSeen": "2026-12-18T00:27:32+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
@@ -869,6 +1198,38 @@
     ],
     "重庆": [
       {
+        "rank": 18,
+        "title": "考研当天多地大到暴雪",
+        "metric": "627.07万",
+        "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 83,
+        "platforms": [
+          "百度"
+        ],
+        "key": "考研当天多地大到暴雪",
+        "firstSeen": "2026-12-18T00:27:32+08:00",
+        "lastSeen": "2026-12-18T00:27:32+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 37,
         "title": "甲亢哥二次打卡重庆",
         "metric": "825.5万",
@@ -889,7 +1250,7 @@
         "key": "甲亢哥二次打卡重庆",
         "firstSeen": "2026-12-17T05:39:03+08:00",
         "lastSeen": "2026-12-17T17:37:19+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 45,

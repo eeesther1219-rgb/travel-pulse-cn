@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-17T05:39:03+08:00",
+  "capturedAt": "2026-12-17T10:14:36+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -9,9 +9,9 @@
       "nodeId": "223",
       "items": [
         {
-          "rank": 37,
+          "rank": 31,
           "title": "甲亢哥二次打卡重庆",
-          "metric": "767.5万",
+          "metric": "820.9万",
           "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
           "platform": "抖音",
           "sourceUrl": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
@@ -22,7 +22,7 @@
           "route": "",
           "type": "目的地热点",
           "why": "目的地讨论升温，可能带动周末及短途出行需求",
-          "score": 64
+          "score": 70
         }
       ]
     },
@@ -36,7 +36,33 @@
       "source": "百度",
       "list": "实时热点",
       "nodeId": "2",
-      "items": []
+      "items": [
+        {
+          "rank": 47,
+          "title": "南方多地暴雪12月少见",
+          "metric": "349.98万",
+          "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
+          "platform": "百度",
+          "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+          "cities": [
+            "北京",
+            "廊坊",
+            "天津",
+            "沧州",
+            "邯郸",
+            "张家口",
+            "成都",
+            "德阳",
+            "眉山",
+            "重庆"
+          ],
+          "destination": "",
+          "route": "",
+          "type": "天气窗口",
+          "why": "天气变化会影响目的地选择、道路条件和户外活动",
+          "score": 54
+        }
+      ]
     },
     {
       "source": "夸克",
@@ -47,9 +73,9 @@
   ],
   "insights": [
     {
-      "rank": 37,
+      "rank": 31,
       "title": "甲亢哥二次打卡重庆",
-      "metric": "767.5万",
+      "metric": "820.9万",
       "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
       "platform": "抖音",
       "sourceUrl": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
@@ -60,13 +86,45 @@
       "route": "",
       "type": "目的地热点",
       "why": "目的地讨论升温，可能带动周末及短途出行需求",
-      "score": 64,
+      "score": 70,
       "platforms": [
         "抖音"
       ],
       "key": "甲亢哥二次打卡重庆",
       "firstSeen": "2026-12-17T05:39:03+08:00",
-      "lastSeen": "2026-12-17T05:39:03+08:00",
+      "lastSeen": "2026-12-17T10:14:36+08:00",
+      "isCurrent": true
+    },
+    {
+      "rank": 47,
+      "title": "南方多地暴雪12月少见",
+      "metric": "349.98万",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
+      "platform": "百度",
+      "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+      "cities": [
+        "北京",
+        "廊坊",
+        "天津",
+        "沧州",
+        "邯郸",
+        "张家口",
+        "成都",
+        "德阳",
+        "眉山",
+        "重庆"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "天气窗口",
+      "why": "天气变化会影响目的地选择、道路条件和户外活动",
+      "score": 54,
+      "platforms": [
+        "百度"
+      ],
+      "key": "南方多地暴雪12月少见",
+      "firstSeen": "2026-12-17T10:14:36+08:00",
+      "lastSeen": "2026-12-17T10:14:36+08:00",
       "isCurrent": true
     },
     {
@@ -174,6 +232,38 @@
   "citySignals": {
     "北京": [
       {
+        "rank": 47,
+        "title": "南方多地暴雪12月少见",
+        "metric": "349.98万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 54,
+        "platforms": [
+          "百度"
+        ],
+        "key": "南方多地暴雪12月少见",
+        "firstSeen": "2026-12-17T10:14:36+08:00",
+        "lastSeen": "2026-12-17T10:14:36+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 8,
         "title": "周兴哲北京演唱会",
         "metric": "32万",
@@ -231,6 +321,38 @@
     ],
     "廊坊": [
       {
+        "rank": 47,
+        "title": "南方多地暴雪12月少见",
+        "metric": "349.98万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 54,
+        "platforms": [
+          "百度"
+        ],
+        "key": "南方多地暴雪12月少见",
+        "firstSeen": "2026-12-17T10:14:36+08:00",
+        "lastSeen": "2026-12-17T10:14:36+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
         "metric": "371.69万",
@@ -264,6 +386,38 @@
       }
     ],
     "天津": [
+      {
+        "rank": 47,
+        "title": "南方多地暴雪12月少见",
+        "metric": "349.98万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 54,
+        "platforms": [
+          "百度"
+        ],
+        "key": "南方多地暴雪12月少见",
+        "firstSeen": "2026-12-17T10:14:36+08:00",
+        "lastSeen": "2026-12-17T10:14:36+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
@@ -299,6 +453,38 @@
     ],
     "沧州": [
       {
+        "rank": 47,
+        "title": "南方多地暴雪12月少见",
+        "metric": "349.98万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 54,
+        "platforms": [
+          "百度"
+        ],
+        "key": "南方多地暴雪12月少见",
+        "firstSeen": "2026-12-17T10:14:36+08:00",
+        "lastSeen": "2026-12-17T10:14:36+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
         "metric": "371.69万",
@@ -332,6 +518,38 @@
       }
     ],
     "邯郸": [
+      {
+        "rank": 47,
+        "title": "南方多地暴雪12月少见",
+        "metric": "349.98万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 54,
+        "platforms": [
+          "百度"
+        ],
+        "key": "南方多地暴雪12月少见",
+        "firstSeen": "2026-12-17T10:14:36+08:00",
+        "lastSeen": "2026-12-17T10:14:36+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
@@ -367,6 +585,38 @@
     ],
     "张家口": [
       {
+        "rank": 47,
+        "title": "南方多地暴雪12月少见",
+        "metric": "349.98万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 54,
+        "platforms": [
+          "百度"
+        ],
+        "key": "南方多地暴雪12月少见",
+        "firstSeen": "2026-12-17T10:14:36+08:00",
+        "lastSeen": "2026-12-17T10:14:36+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
         "metric": "371.69万",
@@ -400,6 +650,38 @@
       }
     ],
     "成都": [
+      {
+        "rank": 47,
+        "title": "南方多地暴雪12月少见",
+        "metric": "349.98万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 54,
+        "platforms": [
+          "百度"
+        ],
+        "key": "南方多地暴雪12月少见",
+        "firstSeen": "2026-12-17T10:14:36+08:00",
+        "lastSeen": "2026-12-17T10:14:36+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
@@ -481,6 +763,38 @@
     ],
     "德阳": [
       {
+        "rank": 47,
+        "title": "南方多地暴雪12月少见",
+        "metric": "349.98万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 54,
+        "platforms": [
+          "百度"
+        ],
+        "key": "南方多地暴雪12月少见",
+        "firstSeen": "2026-12-17T10:14:36+08:00",
+        "lastSeen": "2026-12-17T10:14:36+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
         "metric": "371.69万",
@@ -514,6 +828,38 @@
       }
     ],
     "眉山": [
+      {
+        "rank": 47,
+        "title": "南方多地暴雪12月少见",
+        "metric": "349.98万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 54,
+        "platforms": [
+          "百度"
+        ],
+        "key": "南方多地暴雪12月少见",
+        "firstSeen": "2026-12-17T10:14:36+08:00",
+        "lastSeen": "2026-12-17T10:14:36+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 45,
         "title": "多地列车停运 降雪天气出行先查12306",
@@ -549,9 +895,9 @@
     ],
     "重庆": [
       {
-        "rank": 37,
+        "rank": 31,
         "title": "甲亢哥二次打卡重庆",
-        "metric": "767.5万",
+        "metric": "820.9万",
         "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
         "platform": "抖音",
         "sourceUrl": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
@@ -562,13 +908,45 @@
         "route": "",
         "type": "目的地热点",
         "why": "目的地讨论升温，可能带动周末及短途出行需求",
-        "score": 64,
+        "score": 70,
         "platforms": [
           "抖音"
         ],
         "key": "甲亢哥二次打卡重庆",
         "firstSeen": "2026-12-17T05:39:03+08:00",
-        "lastSeen": "2026-12-17T05:39:03+08:00",
+        "lastSeen": "2026-12-17T10:14:36+08:00",
+        "isCurrent": true
+      },
+      {
+        "rank": 47,
+        "title": "南方多地暴雪12月少见",
+        "metric": "349.98万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
+        "platform": "百度",
+        "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 54,
+        "platforms": [
+          "百度"
+        ],
+        "key": "南方多地暴雪12月少见",
+        "firstSeen": "2026-12-17T10:14:36+08:00",
+        "lastSeen": "2026-12-17T10:14:36+08:00",
         "isCurrent": true
       },
       {

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-18T05:07:16+08:00",
+  "capturedAt": "2026-12-18T09:24:29+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -19,33 +19,7 @@
       "source": "百度",
       "list": "实时热点",
       "nodeId": "2",
-      "items": [
-        {
-          "rank": 18,
-          "title": "考研当天多地大到暴雪",
-          "metric": "628.27万",
-          "url": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA",
-          "platform": "百度",
-          "sourceUrl": "https://www.baidu.com/s?wd=%E8%80%83%E7%A0%94%E5%BD%93%E5%A4%A9%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%88%B0%E6%9A%B4%E9%9B%AA&sa=fyb_news&rsv_dl=fyb_news",
-          "cities": [
-            "北京",
-            "廊坊",
-            "天津",
-            "沧州",
-            "邯郸",
-            "张家口",
-            "成都",
-            "德阳",
-            "眉山",
-            "重庆"
-          ],
-          "destination": "",
-          "route": "",
-          "type": "天气窗口",
-          "why": "天气变化会影响目的地选择、道路条件和户外活动",
-          "score": 83
-        }
-      ]
+      "items": []
     },
     {
       "source": "夸克",
@@ -55,6 +29,29 @@
     }
   ],
   "insights": [
+    {
+      "rank": 8,
+      "title": "周兴哲北京演唱会",
+      "metric": "32万",
+      "url": "https://www.baidu.com/s?wd=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "platform": "微博",
+      "sourceUrl": "https://s.weibo.com/weibo?q=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "cities": [
+        "北京"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "活动客流",
+      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+      "score": 93,
+      "platforms": [
+        "微博"
+      ],
+      "key": "周兴哲北京演唱会",
+      "firstSeen": "2026-12-12T18:58:34+08:00",
+      "lastSeen": "2026-12-12T18:58:34+08:00",
+      "isCurrent": false
+    },
     {
       "rank": 18,
       "title": "考研当天多地大到暴雪",
@@ -85,29 +82,6 @@
       "key": "考研当天多地大到暴雪",
       "firstSeen": "2026-12-18T00:27:32+08:00",
       "lastSeen": "2026-12-18T05:07:16+08:00",
-      "isCurrent": true
-    },
-    {
-      "rank": 8,
-      "title": "周兴哲北京演唱会",
-      "metric": "32万",
-      "url": "https://www.baidu.com/s?wd=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "platform": "微博",
-      "sourceUrl": "https://s.weibo.com/weibo?q=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "cities": [
-        "北京"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "活动客流",
-      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-      "score": 93,
-      "platforms": [
-        "微博"
-      ],
-      "key": "周兴哲北京演唱会",
-      "firstSeen": "2026-12-12T18:58:34+08:00",
-      "lastSeen": "2026-12-12T18:58:34+08:00",
       "isCurrent": false
     },
     {
@@ -247,6 +221,29 @@
   "citySignals": {
     "北京": [
       {
+        "rank": 8,
+        "title": "周兴哲北京演唱会",
+        "metric": "32万",
+        "url": "https://www.baidu.com/s?wd=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "微博",
+        "sourceUrl": "https://s.weibo.com/weibo?q=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 93,
+        "platforms": [
+          "微博"
+        ],
+        "key": "周兴哲北京演唱会",
+        "firstSeen": "2026-12-12T18:58:34+08:00",
+        "lastSeen": "2026-12-12T18:58:34+08:00",
+        "isCurrent": false
+      },
+      {
         "rank": 18,
         "title": "考研当天多地大到暴雪",
         "metric": "628.27万",
@@ -276,29 +273,6 @@
         "key": "考研当天多地大到暴雪",
         "firstSeen": "2026-12-18T00:27:32+08:00",
         "lastSeen": "2026-12-18T05:07:16+08:00",
-        "isCurrent": true
-      },
-      {
-        "rank": 8,
-        "title": "周兴哲北京演唱会",
-        "metric": "32万",
-        "url": "https://www.baidu.com/s?wd=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "微博",
-        "sourceUrl": "https://s.weibo.com/weibo?q=%E5%91%A8%E5%85%B4%E5%93%B2%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 93,
-        "platforms": [
-          "微博"
-        ],
-        "key": "周兴哲北京演唱会",
-        "firstSeen": "2026-12-12T18:58:34+08:00",
-        "lastSeen": "2026-12-12T18:58:34+08:00",
         "isCurrent": false
       },
       {
@@ -397,7 +371,7 @@
         "key": "考研当天多地大到暴雪",
         "firstSeen": "2026-12-18T00:27:32+08:00",
         "lastSeen": "2026-12-18T05:07:16+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 45,
@@ -495,7 +469,7 @@
         "key": "考研当天多地大到暴雪",
         "firstSeen": "2026-12-18T00:27:32+08:00",
         "lastSeen": "2026-12-18T05:07:16+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 45,
@@ -593,7 +567,7 @@
         "key": "考研当天多地大到暴雪",
         "firstSeen": "2026-12-18T00:27:32+08:00",
         "lastSeen": "2026-12-18T05:07:16+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 45,
@@ -691,7 +665,7 @@
         "key": "考研当天多地大到暴雪",
         "firstSeen": "2026-12-18T00:27:32+08:00",
         "lastSeen": "2026-12-18T05:07:16+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 45,
@@ -789,7 +763,7 @@
         "key": "考研当天多地大到暴雪",
         "firstSeen": "2026-12-18T00:27:32+08:00",
         "lastSeen": "2026-12-18T05:07:16+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 45,
@@ -887,7 +861,7 @@
         "key": "考研当天多地大到暴雪",
         "firstSeen": "2026-12-18T00:27:32+08:00",
         "lastSeen": "2026-12-18T05:07:16+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 45,
@@ -1031,7 +1005,7 @@
         "key": "考研当天多地大到暴雪",
         "firstSeen": "2026-12-18T00:27:32+08:00",
         "lastSeen": "2026-12-18T05:07:16+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 45,
@@ -1129,7 +1103,7 @@
         "key": "考研当天多地大到暴雪",
         "firstSeen": "2026-12-18T00:27:32+08:00",
         "lastSeen": "2026-12-18T05:07:16+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 45,
@@ -1227,7 +1201,7 @@
         "key": "考研当天多地大到暴雪",
         "firstSeen": "2026-12-18T00:27:32+08:00",
         "lastSeen": "2026-12-18T05:07:16+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 37,

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-19T23:48:57+08:00",
+  "capturedAt": "2026-12-20T03:44:13+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -7,24 +7,7 @@
       "source": "抖音",
       "list": "热点榜",
       "nodeId": "223",
-      "items": [
-        {
-          "rank": 22,
-          "title": "单依纯北京演唱会",
-          "metric": "900.9万",
-          "url": "https://www.baidu.com/s?wd=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "platform": "抖音",
-          "sourceUrl": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "cities": [
-            "北京"
-          ],
-          "destination": "",
-          "route": "",
-          "type": "活动客流",
-          "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-          "score": 79
-        }
-      ]
+      "items": []
     },
     {
       "source": "微博",
@@ -46,29 +29,6 @@
     }
   ],
   "insights": [
-    {
-      "rank": 22,
-      "title": "单依纯北京演唱会",
-      "metric": "900.9万",
-      "url": "https://www.baidu.com/s?wd=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "platform": "抖音",
-      "sourceUrl": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "cities": [
-        "北京"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "活动客流",
-      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-      "score": 79,
-      "platforms": [
-        "抖音"
-      ],
-      "key": "单依纯北京演唱会",
-      "firstSeen": "2026-12-19T03:40:47+08:00",
-      "lastSeen": "2026-12-19T23:48:57+08:00",
-      "isCurrent": true
-    },
     {
       "rank": 18,
       "title": "考研当天多地大到暴雪",
@@ -99,6 +59,29 @@
       "key": "考研当天多地大到暴雪",
       "firstSeen": "2026-12-18T00:27:32+08:00",
       "lastSeen": "2026-12-18T05:07:16+08:00",
+      "isCurrent": false
+    },
+    {
+      "rank": 22,
+      "title": "单依纯北京演唱会",
+      "metric": "900.9万",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "platform": "抖音",
+      "sourceUrl": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "cities": [
+        "北京"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "活动客流",
+      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+      "score": 79,
+      "platforms": [
+        "抖音"
+      ],
+      "key": "单依纯北京演唱会",
+      "firstSeen": "2026-12-19T03:40:47+08:00",
+      "lastSeen": "2026-12-19T23:48:57+08:00",
       "isCurrent": false
     },
     {
@@ -215,29 +198,6 @@
   "citySignals": {
     "北京": [
       {
-        "rank": 22,
-        "title": "单依纯北京演唱会",
-        "metric": "900.9万",
-        "url": "https://www.baidu.com/s?wd=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 79,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "单依纯北京演唱会",
-        "firstSeen": "2026-12-19T03:40:47+08:00",
-        "lastSeen": "2026-12-19T23:48:57+08:00",
-        "isCurrent": true
-      },
-      {
         "rank": 18,
         "title": "考研当天多地大到暴雪",
         "metric": "628.27万",
@@ -267,6 +227,29 @@
         "key": "考研当天多地大到暴雪",
         "firstSeen": "2026-12-18T00:27:32+08:00",
         "lastSeen": "2026-12-18T05:07:16+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 22,
+        "title": "单依纯北京演唱会",
+        "metric": "900.9万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 79,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "单依纯北京演唱会",
+        "firstSeen": "2026-12-19T03:40:47+08:00",
+        "lastSeen": "2026-12-19T23:48:57+08:00",
         "isCurrent": false
       },
       {

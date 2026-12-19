@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:34:57+08:00",
+  "updatedAt": "2026-12-19T12:55:57+08:00",
   "items": [
     {
       "rank": 8,
@@ -167,9 +167,9 @@
       "isCurrent": false
     },
     {
-      "rank": 15,
+      "rank": 40,
       "title": "单依纯北京演唱会",
-      "metric": "901.2万",
+      "metric": "763.8万",
       "url": "https://www.baidu.com/s?wd=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
       "platform": "抖音",
       "sourceUrl": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
@@ -180,14 +180,14 @@
       "route": "",
       "type": "活动客流",
       "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-      "score": 86,
+      "score": 61,
       "platforms": [
         "抖音"
       ],
       "key": "单依纯北京演唱会",
       "firstSeen": "2026-12-19T03:40:47+08:00",
-      "lastSeen": "2026-12-19T03:40:47+08:00",
-      "isCurrent": false
+      "lastSeen": "2026-12-19T12:55:57+08:00",
+      "isCurrent": true
     }
   ]
 }

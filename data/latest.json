@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-20T15:55:14+08:00",
+  "capturedAt": "2026-12-20T22:21:41+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -7,7 +7,24 @@
       "source": "抖音",
       "list": "热点榜",
       "nodeId": "223",
-      "items": []
+      "items": [
+        {
+          "rank": 23,
+          "title": "单依纯北京演唱会线上直播",
+          "metric": "861.8万",
+          "url": "https://www.baidu.com/s?wd=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A%E7%BA%BF%E4%B8%8A%E7%9B%B4%E6%92%AD",
+          "platform": "抖音",
+          "sourceUrl": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A%E7%BA%BF%E4%B8%8A%E7%9B%B4%E6%92%AD",
+          "cities": [
+            "北京"
+          ],
+          "destination": "",
+          "route": "",
+          "type": "活动客流",
+          "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+          "score": 78
+        }
+      ]
     },
     {
       "source": "微博",
@@ -29,6 +46,29 @@
     }
   ],
   "insights": [
+    {
+      "rank": 23,
+      "title": "单依纯北京演唱会线上直播",
+      "metric": "861.8万",
+      "url": "https://www.baidu.com/s?wd=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A%E7%BA%BF%E4%B8%8A%E7%9B%B4%E6%92%AD",
+      "platform": "抖音",
+      "sourceUrl": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A%E7%BA%BF%E4%B8%8A%E7%9B%B4%E6%92%AD",
+      "cities": [
+        "北京"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "活动客流",
+      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+      "score": 78,
+      "platforms": [
+        "抖音"
+      ],
+      "key": "单依纯北京演唱会线上直播",
+      "firstSeen": "2026-12-20T22:21:41+08:00",
+      "lastSeen": "2026-12-20T22:21:41+08:00",
+      "isCurrent": true
+    },
     {
       "rank": 18,
       "title": "考研当天多地大到暴雪",
@@ -197,6 +237,29 @@
   ],
   "citySignals": {
     "北京": [
+      {
+        "rank": 23,
+        "title": "单依纯北京演唱会线上直播",
+        "metric": "861.8万",
+        "url": "https://www.baidu.com/s?wd=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A%E7%BA%BF%E4%B8%8A%E7%9B%B4%E6%92%AD",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A%E7%BA%BF%E4%B8%8A%E7%9B%B4%E6%92%AD",
+        "cities": [
+          "北京"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 78,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "单依纯北京演唱会线上直播",
+        "firstSeen": "2026-12-20T22:21:41+08:00",
+        "lastSeen": "2026-12-20T22:21:41+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 18,
         "title": "考研当天多地大到暴雪",

@@ -1,38 +1,6 @@
 {
-  "updatedAt": "2026-12-21T13:18:33+08:00",
+  "updatedAt": "2026-12-21T22:55:25+08:00",
   "items": [
-    {
-      "rank": 45,
-      "title": "多地列车停运 降雪天气出行先查12306",
-      "metric": "371.69万",
-      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90%20%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306",
-      "platform": "百度",
-      "sourceUrl": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%88%97%E8%BD%A6%E5%81%9C%E8%BF%90+%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E5%87%BA%E8%A1%8C%E5%85%88%E6%9F%A512306&sa=fyb_news&rsv_dl=fyb_news",
-      "cities": [
-        "北京",
-        "廊坊",
-        "天津",
-        "沧州",
-        "邯郸",
-        "张家口",
-        "成都",
-        "德阳",
-        "眉山",
-        "重庆"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "天气窗口",
-      "why": "天气变化会影响目的地选择、道路条件和户外活动",
-      "score": 56,
-      "platforms": [
-        "百度"
-      ],
-      "key": "多地列车停运降雪天气出行先查12306",
-      "firstSeen": "2026-12-14T15:42:22+08:00",
-      "lastSeen": "2026-12-14T15:42:22+08:00",
-      "isCurrent": false
-    },
     {
       "rank": 37,
       "title": "甲亢哥二次打卡重庆",

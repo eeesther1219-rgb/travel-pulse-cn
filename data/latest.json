@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-22T19:22:10+08:00",
+  "capturedAt": "2026-12-23T03:10:21+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -7,7 +7,33 @@
       "source": "抖音",
       "list": "热点榜",
       "nodeId": "223",
-      "items": []
+      "items": [
+        {
+          "rank": 3,
+          "title": "雪假带热北方多地冬季旅游",
+          "metric": "1110.2万",
+          "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+          "platform": "抖音",
+          "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+          "cities": [
+            "北京",
+            "廊坊",
+            "天津",
+            "沧州",
+            "邯郸",
+            "张家口",
+            "成都",
+            "德阳",
+            "眉山",
+            "重庆"
+          ],
+          "destination": "",
+          "route": "",
+          "type": "假期窗口",
+          "why": "放假安排可能提前释放家庭短途游和周边游需求",
+          "score": 98
+        }
+      ]
     },
     {
       "source": "微博",
@@ -29,6 +55,38 @@
     }
   ],
   "insights": [
+    {
+      "rank": 3,
+      "title": "雪假带热北方多地冬季旅游",
+      "metric": "1110.2万",
+      "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+      "platform": "抖音",
+      "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+      "cities": [
+        "北京",
+        "廊坊",
+        "天津",
+        "沧州",
+        "邯郸",
+        "张家口",
+        "成都",
+        "德阳",
+        "眉山",
+        "重庆"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "假期窗口",
+      "why": "放假安排可能提前释放家庭短途游和周边游需求",
+      "score": 98,
+      "platforms": [
+        "抖音"
+      ],
+      "key": "雪假带热北方多地冬季旅游",
+      "firstSeen": "2026-12-23T03:10:21+08:00",
+      "lastSeen": "2026-12-23T03:10:21+08:00",
+      "isCurrent": true
+    },
     {
       "rank": 18,
       "title": "考研当天多地大到暴雪",
@@ -166,6 +224,38 @@
   "citySignals": {
     "北京": [
       {
+        "rank": 3,
+        "title": "雪假带热北方多地冬季旅游",
+        "metric": "1110.2万",
+        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "假期窗口",
+        "why": "放假安排可能提前释放家庭短途游和周边游需求",
+        "score": 98,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "雪假带热北方多地冬季旅游",
+        "firstSeen": "2026-12-23T03:10:21+08:00",
+        "lastSeen": "2026-12-23T03:10:21+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 18,
         "title": "考研当天多地大到暴雪",
         "metric": "628.27万",
@@ -278,6 +368,38 @@
     ],
     "廊坊": [
       {
+        "rank": 3,
+        "title": "雪假带热北方多地冬季旅游",
+        "metric": "1110.2万",
+        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "假期窗口",
+        "why": "放假安排可能提前释放家庭短途游和周边游需求",
+        "score": 98,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "雪假带热北方多地冬季旅游",
+        "firstSeen": "2026-12-23T03:10:21+08:00",
+        "lastSeen": "2026-12-23T03:10:21+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 18,
         "title": "考研当天多地大到暴雪",
         "metric": "628.27万",
@@ -343,6 +465,38 @@
       }
     ],
     "天津": [
+      {
+        "rank": 3,
+        "title": "雪假带热北方多地冬季旅游",
+        "metric": "1110.2万",
+        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "假期窗口",
+        "why": "放假安排可能提前释放家庭短途游和周边游需求",
+        "score": 98,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "雪假带热北方多地冬季旅游",
+        "firstSeen": "2026-12-23T03:10:21+08:00",
+        "lastSeen": "2026-12-23T03:10:21+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 18,
         "title": "考研当天多地大到暴雪",
@@ -410,6 +564,38 @@
     ],
     "沧州": [
       {
+        "rank": 3,
+        "title": "雪假带热北方多地冬季旅游",
+        "metric": "1110.2万",
+        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "假期窗口",
+        "why": "放假安排可能提前释放家庭短途游和周边游需求",
+        "score": 98,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "雪假带热北方多地冬季旅游",
+        "firstSeen": "2026-12-23T03:10:21+08:00",
+        "lastSeen": "2026-12-23T03:10:21+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 18,
         "title": "考研当天多地大到暴雪",
         "metric": "628.27万",
@@ -475,6 +661,38 @@
       }
     ],
     "邯郸": [
+      {
+        "rank": 3,
+        "title": "雪假带热北方多地冬季旅游",
+        "metric": "1110.2万",
+        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "假期窗口",
+        "why": "放假安排可能提前释放家庭短途游和周边游需求",
+        "score": 98,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "雪假带热北方多地冬季旅游",
+        "firstSeen": "2026-12-23T03:10:21+08:00",
+        "lastSeen": "2026-12-23T03:10:21+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 18,
         "title": "考研当天多地大到暴雪",
@@ -542,6 +760,38 @@
     ],
     "张家口": [
       {
+        "rank": 3,
+        "title": "雪假带热北方多地冬季旅游",
+        "metric": "1110.2万",
+        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "假期窗口",
+        "why": "放假安排可能提前释放家庭短途游和周边游需求",
+        "score": 98,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "雪假带热北方多地冬季旅游",
+        "firstSeen": "2026-12-23T03:10:21+08:00",
+        "lastSeen": "2026-12-23T03:10:21+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 18,
         "title": "考研当天多地大到暴雪",
         "metric": "628.27万",
@@ -607,6 +857,38 @@
       }
     ],
     "成都": [
+      {
+        "rank": 3,
+        "title": "雪假带热北方多地冬季旅游",
+        "metric": "1110.2万",
+        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "假期窗口",
+        "why": "放假安排可能提前释放家庭短途游和周边游需求",
+        "score": 98,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "雪假带热北方多地冬季旅游",
+        "firstSeen": "2026-12-23T03:10:21+08:00",
+        "lastSeen": "2026-12-23T03:10:21+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 18,
         "title": "考研当天多地大到暴雪",
@@ -674,6 +956,38 @@
     ],
     "德阳": [
       {
+        "rank": 3,
+        "title": "雪假带热北方多地冬季旅游",
+        "metric": "1110.2万",
+        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "假期窗口",
+        "why": "放假安排可能提前释放家庭短途游和周边游需求",
+        "score": 98,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "雪假带热北方多地冬季旅游",
+        "firstSeen": "2026-12-23T03:10:21+08:00",
+        "lastSeen": "2026-12-23T03:10:21+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 18,
         "title": "考研当天多地大到暴雪",
         "metric": "628.27万",
@@ -740,6 +1054,38 @@
     ],
     "眉山": [
       {
+        "rank": 3,
+        "title": "雪假带热北方多地冬季旅游",
+        "metric": "1110.2万",
+        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "假期窗口",
+        "why": "放假安排可能提前释放家庭短途游和周边游需求",
+        "score": 98,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "雪假带热北方多地冬季旅游",
+        "firstSeen": "2026-12-23T03:10:21+08:00",
+        "lastSeen": "2026-12-23T03:10:21+08:00",
+        "isCurrent": true
+      },
+      {
         "rank": 18,
         "title": "考研当天多地大到暴雪",
         "metric": "628.27万",
@@ -805,6 +1151,38 @@
       }
     ],
     "重庆": [
+      {
+        "rank": 3,
+        "title": "雪假带热北方多地冬季旅游",
+        "metric": "1110.2万",
+        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "假期窗口",
+        "why": "放假安排可能提前释放家庭短途游和周边游需求",
+        "score": 98,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "雪假带热北方多地冬季旅游",
+        "firstSeen": "2026-12-23T03:10:21+08:00",
+        "lastSeen": "2026-12-23T03:10:21+08:00",
+        "isCurrent": true
+      },
       {
         "rank": 18,
         "title": "考研当天多地大到暴雪",

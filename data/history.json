@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:21:12+08:00",
+  "updatedAt": "2026-12-24T16:41:59+08:00",
   "items": [
     {
       "rank": 37,
@@ -22,38 +22,6 @@
       "key": "甲亢哥二次打卡重庆",
       "firstSeen": "2026-12-17T05:39:03+08:00",
       "lastSeen": "2026-12-17T17:37:19+08:00",
-      "isCurrent": false
-    },
-    {
-      "rank": 47,
-      "title": "南方多地暴雪12月少见",
-      "metric": "349.98万",
-      "url": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81",
-      "platform": "百度",
-      "sourceUrl": "https://www.baidu.com/s?wd=%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E6%9A%B4%E9%9B%AA12%E6%9C%88%E5%B0%91%E8%A7%81&sa=fyb_news&rsv_dl=fyb_news",
-      "cities": [
-        "北京",
-        "廊坊",
-        "天津",
-        "沧州",
-        "邯郸",
-        "张家口",
-        "成都",
-        "德阳",
-        "眉山",
-        "重庆"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "天气窗口",
-      "why": "天气变化会影响目的地选择、道路条件和户外活动",
-      "score": 54,
-      "platforms": [
-        "百度"
-      ],
-      "key": "南方多地暴雪12月少见",
-      "firstSeen": "2026-12-17T10:14:36+08:00",
-      "lastSeen": "2026-12-17T10:14:36+08:00",
       "isCurrent": false
     },
     {

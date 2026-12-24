@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-24T16:41:59+08:00",
+  "capturedAt": "2026-12-25T00:22:03+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -137,29 +137,6 @@
       "key": "单依纯北京演唱会线上直播",
       "firstSeen": "2026-12-20T22:21:41+08:00",
       "lastSeen": "2026-12-20T22:21:41+08:00",
-      "isCurrent": false
-    },
-    {
-      "rank": 37,
-      "title": "甲亢哥二次打卡重庆",
-      "metric": "825.5万",
-      "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
-      "platform": "抖音",
-      "sourceUrl": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
-      "cities": [
-        "重庆"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "目的地热点",
-      "why": "目的地讨论升温，可能带动周末及短途出行需求",
-      "score": 64,
-      "platforms": [
-        "抖音"
-      ],
-      "key": "甲亢哥二次打卡重庆",
-      "firstSeen": "2026-12-17T05:39:03+08:00",
-      "lastSeen": "2026-12-17T17:37:19+08:00",
       "isCurrent": false
     }
   ],
@@ -867,29 +844,6 @@
         "key": "考研当天多地大到暴雪",
         "firstSeen": "2026-12-18T00:27:32+08:00",
         "lastSeen": "2026-12-18T05:07:16+08:00",
-        "isCurrent": false
-      },
-      {
-        "rank": 37,
-        "title": "甲亢哥二次打卡重庆",
-        "metric": "825.5万",
-        "url": "https://www.baidu.com/s?wd=%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E6%AC%A1%E6%89%93%E5%8D%A1%E9%87%8D%E5%BA%86",
-        "cities": [
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "目的地热点",
-        "why": "目的地讨论升温，可能带动周末及短途出行需求",
-        "score": 64,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "甲亢哥二次打卡重庆",
-        "firstSeen": "2026-12-17T05:39:03+08:00",
-        "lastSeen": "2026-12-17T17:37:19+08:00",
         "isCurrent": false
       }
     ]

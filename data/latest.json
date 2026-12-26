@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26T17:43:50+08:00",
+  "capturedAt": "2026-12-27T00:15:21+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -62,29 +62,6 @@
       "isCurrent": false
     },
     {
-      "rank": 22,
-      "title": "单依纯北京演唱会",
-      "metric": "900.9万",
-      "url": "https://www.baidu.com/s?wd=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "platform": "抖音",
-      "sourceUrl": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "cities": [
-        "北京"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "活动客流",
-      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-      "score": 79,
-      "platforms": [
-        "抖音"
-      ],
-      "key": "单依纯北京演唱会",
-      "firstSeen": "2026-12-19T03:40:47+08:00",
-      "lastSeen": "2026-12-19T23:48:57+08:00",
-      "isCurrent": false
-    },
-    {
       "rank": 23,
       "title": "单依纯北京演唱会线上直播",
       "metric": "861.8万",
@@ -140,29 +117,6 @@
         "key": "雪假带热北方多地冬季旅游",
         "firstSeen": "2026-12-23T03:10:21+08:00",
         "lastSeen": "2026-12-23T08:21:32+08:00",
-        "isCurrent": false
-      },
-      {
-        "rank": 22,
-        "title": "单依纯北京演唱会",
-        "metric": "900.9万",
-        "url": "https://www.baidu.com/s?wd=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 79,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "单依纯北京演唱会",
-        "firstSeen": "2026-12-19T03:40:47+08:00",
-        "lastSeen": "2026-12-19T23:48:57+08:00",
         "isCurrent": false
       },
       {

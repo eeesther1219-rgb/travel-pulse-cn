@@ -1,29 +1,6 @@
 {
-  "updatedAt": "2026-12-27T15:01:53+08:00",
+  "updatedAt": "2026-12-27T22:25:30+08:00",
   "items": [
-    {
-      "rank": 23,
-      "title": "单依纯北京演唱会线上直播",
-      "metric": "861.8万",
-      "url": "https://www.baidu.com/s?wd=%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A%E7%BA%BF%E4%B8%8A%E7%9B%B4%E6%92%AD",
-      "platform": "抖音",
-      "sourceUrl": "https://www.douyin.com/search/%E5%8D%95%E4%BE%9D%E7%BA%AF%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A%E7%BA%BF%E4%B8%8A%E7%9B%B4%E6%92%AD",
-      "cities": [
-        "北京"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "活动客流",
-      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-      "score": 78,
-      "platforms": [
-        "抖音"
-      ],
-      "key": "单依纯北京演唱会线上直播",
-      "firstSeen": "2026-12-20T22:21:41+08:00",
-      "lastSeen": "2026-12-20T22:21:41+08:00",
-      "isCurrent": false
-    },
     {
       "rank": 3,
       "title": "雪假带热北方多地冬季旅游",
@@ -78,6 +55,38 @@
       "firstSeen": "2026-12-27T08:34:50+08:00",
       "lastSeen": "2026-12-27T08:34:50+08:00",
       "isCurrent": false
+    },
+    {
+      "rank": 12,
+      "title": "全国铁路28日起实行新列车运行图",
+      "metric": "198.5万",
+      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+      "platform": "夸克",
+      "sourceUrl": "https://so.m.sm.cn/s?q=%E5%85%A8%E5%9B%BD%E9%93%81%E8%B7%AF28%E6%97%A5%E8%B5%B7%E5%AE%9E%E8%A1%8C%E6%96%B0%E5%88%97%E8%BD%A6%E8%BF%90%E8%A1%8C%E5%9B%BE",
+      "cities": [
+        "北京",
+        "廊坊",
+        "天津",
+        "沧州",
+        "邯郸",
+        "张家口",
+        "成都",
+        "德阳",
+        "眉山",
+        "重庆"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "交通变化",
+      "why": "交通变化会影响跨城出行计划",
+      "score": 89,
+      "platforms": [
+        "夸克"
+      ],
+      "key": "全国铁路28日起实行新列车运行图",
+      "firstSeen": "2026-12-27T22:25:30+08:00",
+      "lastSeen": "2026-12-27T22:25:30+08:00",
+      "isCurrent": true
     }
   ]
 }

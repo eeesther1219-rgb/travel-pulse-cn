@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:46:23+08:00",
+  "updatedAt": "2026-12-27T08:34:50+08:00",
   "items": [
     {
       "rank": 23,
@@ -55,6 +55,29 @@
       "firstSeen": "2026-12-23T03:10:21+08:00",
       "lastSeen": "2026-12-23T08:21:32+08:00",
       "isCurrent": false
+    },
+    {
+      "rank": 29,
+      "title": "袁一琦重庆演唱会",
+      "metric": "839.5万",
+      "url": "https://www.baidu.com/s?wd=%E8%A2%81%E4%B8%80%E7%90%A6%E9%87%8D%E5%BA%86%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "platform": "抖音",
+      "sourceUrl": "https://www.douyin.com/search/%E8%A2%81%E4%B8%80%E7%90%A6%E9%87%8D%E5%BA%86%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "cities": [
+        "重庆"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "活动客流",
+      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+      "score": 72,
+      "platforms": [
+        "抖音"
+      ],
+      "key": "袁一琦重庆演唱会",
+      "firstSeen": "2026-12-27T08:34:50+08:00",
+      "lastSeen": "2026-12-27T08:34:50+08:00",
+      "isCurrent": true
     }
   ]
 }

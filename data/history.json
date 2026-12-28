@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:00:01+08:00",
+  "updatedAt": "2026-12-29T00:19:20+08:00",
   "items": [
     {
       "rank": 3,
@@ -86,6 +86,38 @@
       "key": "全国铁路28日起实行新列车运行图",
       "firstSeen": "2026-12-27T22:25:30+08:00",
       "lastSeen": "2026-12-28T14:00:01+08:00",
+      "isCurrent": false
+    },
+    {
+      "rank": 32,
+      "title": "全国多地大屏直播张杰跨年演唱会",
+      "metric": "770.8万",
+      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "platform": "抖音",
+      "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "cities": [
+        "北京",
+        "廊坊",
+        "天津",
+        "沧州",
+        "邯郸",
+        "张家口",
+        "成都",
+        "德阳",
+        "眉山",
+        "重庆"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "活动客流",
+      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+      "score": 69,
+      "platforms": [
+        "抖音"
+      ],
+      "key": "全国多地大屏直播张杰跨年演唱会",
+      "firstSeen": "2026-12-29T00:19:20+08:00",
+      "lastSeen": "2026-12-29T00:19:20+08:00",
       "isCurrent": true
     }
   ]

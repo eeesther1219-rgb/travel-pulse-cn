@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-29T00:19:20+08:00",
+  "capturedAt": "2026-12-29T08:58:27+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -7,33 +7,7 @@
       "source": "抖音",
       "list": "热点榜",
       "nodeId": "223",
-      "items": [
-        {
-          "rank": 32,
-          "title": "全国多地大屏直播张杰跨年演唱会",
-          "metric": "770.8万",
-          "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "platform": "抖音",
-          "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-          "cities": [
-            "北京",
-            "廊坊",
-            "天津",
-            "沧州",
-            "邯郸",
-            "张家口",
-            "成都",
-            "德阳",
-            "眉山",
-            "重庆"
-          ],
-          "destination": "",
-          "route": "",
-          "type": "活动客流",
-          "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-          "score": 69
-        }
-      ]
+      "items": []
     },
     {
       "source": "微博",
@@ -55,38 +29,6 @@
     }
   ],
   "insights": [
-    {
-      "rank": 32,
-      "title": "全国多地大屏直播张杰跨年演唱会",
-      "metric": "770.8万",
-      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "platform": "抖音",
-      "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "cities": [
-        "北京",
-        "廊坊",
-        "天津",
-        "沧州",
-        "邯郸",
-        "张家口",
-        "成都",
-        "德阳",
-        "眉山",
-        "重庆"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "活动客流",
-      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-      "score": 69,
-      "platforms": [
-        "抖音"
-      ],
-      "key": "全国多地大屏直播张杰跨年演唱会",
-      "firstSeen": "2026-12-29T00:19:20+08:00",
-      "lastSeen": "2026-12-29T00:19:20+08:00",
-      "isCurrent": true
-    },
     {
       "rank": 3,
       "title": "雪假带热北方多地冬季旅游",
@@ -143,6 +85,38 @@
       "isCurrent": false
     },
     {
+      "rank": 32,
+      "title": "全国多地大屏直播张杰跨年演唱会",
+      "metric": "770.8万",
+      "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "platform": "抖音",
+      "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "cities": [
+        "北京",
+        "廊坊",
+        "天津",
+        "沧州",
+        "邯郸",
+        "张家口",
+        "成都",
+        "德阳",
+        "眉山",
+        "重庆"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "活动客流",
+      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+      "score": 69,
+      "platforms": [
+        "抖音"
+      ],
+      "key": "全国多地大屏直播张杰跨年演唱会",
+      "firstSeen": "2026-12-29T00:19:20+08:00",
+      "lastSeen": "2026-12-29T00:19:20+08:00",
+      "isCurrent": false
+    },
+    {
       "rank": 40,
       "title": "全国铁路28日起实行新列车运行图",
       "metric": "170.7万",
@@ -178,38 +152,6 @@
   "citySignals": {
     "北京": [
       {
-        "rank": 32,
-        "title": "全国多地大屏直播张杰跨年演唱会",
-        "metric": "770.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 69,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "全国多地大屏直播张杰跨年演唱会",
-        "firstSeen": "2026-12-29T00:19:20+08:00",
-        "lastSeen": "2026-12-29T00:19:20+08:00",
-        "isCurrent": true
-      },
-      {
         "rank": 3,
         "title": "雪假带热北方多地冬季旅游",
         "metric": "1154.8万",
@@ -239,6 +181,38 @@
         "key": "雪假带热北方多地冬季旅游",
         "firstSeen": "2026-12-23T03:10:21+08:00",
         "lastSeen": "2026-12-23T08:21:32+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 32,
+        "title": "全国多地大屏直播张杰跨年演唱会",
+        "metric": "770.8万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 69,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "全国多地大屏直播张杰跨年演唱会",
+        "firstSeen": "2026-12-29T00:19:20+08:00",
+        "lastSeen": "2026-12-29T00:19:20+08:00",
         "isCurrent": false
       },
       {
@@ -276,38 +250,6 @@
     ],
     "廊坊": [
       {
-        "rank": 32,
-        "title": "全国多地大屏直播张杰跨年演唱会",
-        "metric": "770.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 69,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "全国多地大屏直播张杰跨年演唱会",
-        "firstSeen": "2026-12-29T00:19:20+08:00",
-        "lastSeen": "2026-12-29T00:19:20+08:00",
-        "isCurrent": true
-      },
-      {
         "rank": 3,
         "title": "雪假带热北方多地冬季旅游",
         "metric": "1154.8万",
@@ -337,6 +279,38 @@
         "key": "雪假带热北方多地冬季旅游",
         "firstSeen": "2026-12-23T03:10:21+08:00",
         "lastSeen": "2026-12-23T08:21:32+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 32,
+        "title": "全国多地大屏直播张杰跨年演唱会",
+        "metric": "770.8万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 69,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "全国多地大屏直播张杰跨年演唱会",
+        "firstSeen": "2026-12-29T00:19:20+08:00",
+        "lastSeen": "2026-12-29T00:19:20+08:00",
         "isCurrent": false
       },
       {
@@ -374,38 +348,6 @@
     ],
     "天津": [
       {
-        "rank": 32,
-        "title": "全国多地大屏直播张杰跨年演唱会",
-        "metric": "770.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 69,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "全国多地大屏直播张杰跨年演唱会",
-        "firstSeen": "2026-12-29T00:19:20+08:00",
-        "lastSeen": "2026-12-29T00:19:20+08:00",
-        "isCurrent": true
-      },
-      {
         "rank": 3,
         "title": "雪假带热北方多地冬季旅游",
         "metric": "1154.8万",
@@ -435,6 +377,38 @@
         "key": "雪假带热北方多地冬季旅游",
         "firstSeen": "2026-12-23T03:10:21+08:00",
         "lastSeen": "2026-12-23T08:21:32+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 32,
+        "title": "全国多地大屏直播张杰跨年演唱会",
+        "metric": "770.8万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 69,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "全国多地大屏直播张杰跨年演唱会",
+        "firstSeen": "2026-12-29T00:19:20+08:00",
+        "lastSeen": "2026-12-29T00:19:20+08:00",
         "isCurrent": false
       },
       {
@@ -472,38 +446,6 @@
     ],
     "沧州": [
       {
-        "rank": 32,
-        "title": "全国多地大屏直播张杰跨年演唱会",
-        "metric": "770.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 69,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "全国多地大屏直播张杰跨年演唱会",
-        "firstSeen": "2026-12-29T00:19:20+08:00",
-        "lastSeen": "2026-12-29T00:19:20+08:00",
-        "isCurrent": true
-      },
-      {
         "rank": 3,
         "title": "雪假带热北方多地冬季旅游",
         "metric": "1154.8万",
@@ -533,6 +475,38 @@
         "key": "雪假带热北方多地冬季旅游",
         "firstSeen": "2026-12-23T03:10:21+08:00",
         "lastSeen": "2026-12-23T08:21:32+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 32,
+        "title": "全国多地大屏直播张杰跨年演唱会",
+        "metric": "770.8万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 69,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "全国多地大屏直播张杰跨年演唱会",
+        "firstSeen": "2026-12-29T00:19:20+08:00",
+        "lastSeen": "2026-12-29T00:19:20+08:00",
         "isCurrent": false
       },
       {
@@ -570,38 +544,6 @@
     ],
     "邯郸": [
       {
-        "rank": 32,
-        "title": "全国多地大屏直播张杰跨年演唱会",
-        "metric": "770.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 69,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "全国多地大屏直播张杰跨年演唱会",
-        "firstSeen": "2026-12-29T00:19:20+08:00",
-        "lastSeen": "2026-12-29T00:19:20+08:00",
-        "isCurrent": true
-      },
-      {
         "rank": 3,
         "title": "雪假带热北方多地冬季旅游",
         "metric": "1154.8万",
@@ -631,6 +573,38 @@
         "key": "雪假带热北方多地冬季旅游",
         "firstSeen": "2026-12-23T03:10:21+08:00",
         "lastSeen": "2026-12-23T08:21:32+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 32,
+        "title": "全国多地大屏直播张杰跨年演唱会",
+        "metric": "770.8万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 69,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "全国多地大屏直播张杰跨年演唱会",
+        "firstSeen": "2026-12-29T00:19:20+08:00",
+        "lastSeen": "2026-12-29T00:19:20+08:00",
         "isCurrent": false
       },
       {
@@ -668,38 +642,6 @@
     ],
     "张家口": [
       {
-        "rank": 32,
-        "title": "全国多地大屏直播张杰跨年演唱会",
-        "metric": "770.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 69,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "全国多地大屏直播张杰跨年演唱会",
-        "firstSeen": "2026-12-29T00:19:20+08:00",
-        "lastSeen": "2026-12-29T00:19:20+08:00",
-        "isCurrent": true
-      },
-      {
         "rank": 3,
         "title": "雪假带热北方多地冬季旅游",
         "metric": "1154.8万",
@@ -729,6 +671,38 @@
         "key": "雪假带热北方多地冬季旅游",
         "firstSeen": "2026-12-23T03:10:21+08:00",
         "lastSeen": "2026-12-23T08:21:32+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 32,
+        "title": "全国多地大屏直播张杰跨年演唱会",
+        "metric": "770.8万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 69,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "全国多地大屏直播张杰跨年演唱会",
+        "firstSeen": "2026-12-29T00:19:20+08:00",
+        "lastSeen": "2026-12-29T00:19:20+08:00",
         "isCurrent": false
       },
       {
@@ -766,38 +740,6 @@
     ],
     "成都": [
       {
-        "rank": 32,
-        "title": "全国多地大屏直播张杰跨年演唱会",
-        "metric": "770.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 69,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "全国多地大屏直播张杰跨年演唱会",
-        "firstSeen": "2026-12-29T00:19:20+08:00",
-        "lastSeen": "2026-12-29T00:19:20+08:00",
-        "isCurrent": true
-      },
-      {
         "rank": 3,
         "title": "雪假带热北方多地冬季旅游",
         "metric": "1154.8万",
@@ -827,6 +769,38 @@
         "key": "雪假带热北方多地冬季旅游",
         "firstSeen": "2026-12-23T03:10:21+08:00",
         "lastSeen": "2026-12-23T08:21:32+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 32,
+        "title": "全国多地大屏直播张杰跨年演唱会",
+        "metric": "770.8万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 69,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "全国多地大屏直播张杰跨年演唱会",
+        "firstSeen": "2026-12-29T00:19:20+08:00",
+        "lastSeen": "2026-12-29T00:19:20+08:00",
         "isCurrent": false
       },
       {
@@ -864,38 +838,6 @@
     ],
     "德阳": [
       {
-        "rank": 32,
-        "title": "全国多地大屏直播张杰跨年演唱会",
-        "metric": "770.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 69,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "全国多地大屏直播张杰跨年演唱会",
-        "firstSeen": "2026-12-29T00:19:20+08:00",
-        "lastSeen": "2026-12-29T00:19:20+08:00",
-        "isCurrent": true
-      },
-      {
         "rank": 3,
         "title": "雪假带热北方多地冬季旅游",
         "metric": "1154.8万",
@@ -925,6 +867,38 @@
         "key": "雪假带热北方多地冬季旅游",
         "firstSeen": "2026-12-23T03:10:21+08:00",
         "lastSeen": "2026-12-23T08:21:32+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 32,
+        "title": "全国多地大屏直播张杰跨年演唱会",
+        "metric": "770.8万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 69,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "全国多地大屏直播张杰跨年演唱会",
+        "firstSeen": "2026-12-29T00:19:20+08:00",
+        "lastSeen": "2026-12-29T00:19:20+08:00",
         "isCurrent": false
       },
       {
@@ -962,38 +936,6 @@
     ],
     "眉山": [
       {
-        "rank": 32,
-        "title": "全国多地大屏直播张杰跨年演唱会",
-        "metric": "770.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 69,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "全国多地大屏直播张杰跨年演唱会",
-        "firstSeen": "2026-12-29T00:19:20+08:00",
-        "lastSeen": "2026-12-29T00:19:20+08:00",
-        "isCurrent": true
-      },
-      {
         "rank": 3,
         "title": "雪假带热北方多地冬季旅游",
         "metric": "1154.8万",
@@ -1023,6 +965,38 @@
         "key": "雪假带热北方多地冬季旅游",
         "firstSeen": "2026-12-23T03:10:21+08:00",
         "lastSeen": "2026-12-23T08:21:32+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 32,
+        "title": "全国多地大屏直播张杰跨年演唱会",
+        "metric": "770.8万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 69,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "全国多地大屏直播张杰跨年演唱会",
+        "firstSeen": "2026-12-29T00:19:20+08:00",
+        "lastSeen": "2026-12-29T00:19:20+08:00",
         "isCurrent": false
       },
       {
@@ -1059,38 +1033,6 @@
       }
     ],
     "重庆": [
-      {
-        "rank": 32,
-        "title": "全国多地大屏直播张杰跨年演唱会",
-        "metric": "770.8万",
-        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "北京",
-          "廊坊",
-          "天津",
-          "沧州",
-          "邯郸",
-          "张家口",
-          "成都",
-          "德阳",
-          "眉山",
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 69,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "全国多地大屏直播张杰跨年演唱会",
-        "firstSeen": "2026-12-29T00:19:20+08:00",
-        "lastSeen": "2026-12-29T00:19:20+08:00",
-        "isCurrent": true
-      },
       {
         "rank": 3,
         "title": "雪假带热北方多地冬季旅游",
@@ -1144,6 +1086,38 @@
         "key": "袁一琦重庆演唱会",
         "firstSeen": "2026-12-27T08:34:50+08:00",
         "lastSeen": "2026-12-27T08:34:50+08:00",
+        "isCurrent": false
+      },
+      {
+        "rank": 32,
+        "title": "全国多地大屏直播张杰跨年演唱会",
+        "metric": "770.8万",
+        "url": "https://www.baidu.com/s?wd=%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%A4%9A%E5%9C%B0%E5%A4%A7%E5%B1%8F%E7%9B%B4%E6%92%AD%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "北京",
+          "廊坊",
+          "天津",
+          "沧州",
+          "邯郸",
+          "张家口",
+          "成都",
+          "德阳",
+          "眉山",
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 69,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "全国多地大屏直播张杰跨年演唱会",
+        "firstSeen": "2026-12-29T00:19:20+08:00",
+        "lastSeen": "2026-12-29T00:19:20+08:00",
         "isCurrent": false
       },
       {

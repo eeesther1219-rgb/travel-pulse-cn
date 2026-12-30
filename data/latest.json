@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-30T07:26:38+08:00",
+  "capturedAt": "2026-12-30T13:59:44+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -25,17 +25,43 @@
       "source": "夸克",
       "list": "热搜榜",
       "nodeId": "140",
-      "items": []
+      "items": [
+        {
+          "rank": 30,
+          "title": "多地将迎“断崖式”降温",
+          "metric": "180.0万",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+          "platform": "夸克",
+          "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+          "cities": [
+            "北京",
+            "廊坊",
+            "天津",
+            "沧州",
+            "邯郸",
+            "张家口",
+            "成都",
+            "德阳",
+            "眉山",
+            "重庆"
+          ],
+          "destination": "",
+          "route": "",
+          "type": "天气窗口",
+          "why": "天气变化会影响目的地选择、道路条件和户外活动",
+          "score": 71
+        }
+      ]
     }
   ],
   "insights": [
     {
-      "rank": 3,
-      "title": "雪假带热北方多地冬季旅游",
-      "metric": "1154.8万",
-      "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
-      "platform": "抖音",
-      "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+      "rank": 30,
+      "title": "多地将迎“断崖式”降温",
+      "metric": "180.0万",
+      "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+      "platform": "夸克",
+      "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
       "cities": [
         "北京",
         "廊坊",
@@ -50,16 +76,16 @@
       ],
       "destination": "",
       "route": "",
-      "type": "假期窗口",
-      "why": "放假安排可能提前释放家庭短途游和周边游需求",
-      "score": 98,
+      "type": "天气窗口",
+      "why": "天气变化会影响目的地选择、道路条件和户外活动",
+      "score": 71,
       "platforms": [
-        "抖音"
+        "夸克"
       ],
-      "key": "雪假带热北方多地冬季旅游",
-      "firstSeen": "2026-12-23T03:10:21+08:00",
-      "lastSeen": "2026-12-23T08:21:32+08:00",
-      "isCurrent": false
+      "key": "多地将迎断崖式降温",
+      "firstSeen": "2026-12-30T13:59:44+08:00",
+      "lastSeen": "2026-12-30T13:59:44+08:00",
+      "isCurrent": true
     },
     {
       "rank": 29,
@@ -152,12 +178,12 @@
   "citySignals": {
     "北京": [
       {
-        "rank": 3,
-        "title": "雪假带热北方多地冬季旅游",
-        "metric": "1154.8万",
-        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "rank": 30,
+        "title": "多地将迎“断崖式”降温",
+        "metric": "180.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
         "cities": [
           "北京",
           "廊坊",
@@ -172,16 +198,16 @@
         ],
         "destination": "",
         "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 98,
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 71,
         "platforms": [
-          "抖音"
+          "夸克"
         ],
-        "key": "雪假带热北方多地冬季旅游",
-        "firstSeen": "2026-12-23T03:10:21+08:00",
-        "lastSeen": "2026-12-23T08:21:32+08:00",
-        "isCurrent": false
+        "key": "多地将迎断崖式降温",
+        "firstSeen": "2026-12-30T13:59:44+08:00",
+        "lastSeen": "2026-12-30T13:59:44+08:00",
+        "isCurrent": true
       },
       {
         "rank": 32,
@@ -250,12 +276,12 @@
     ],
     "廊坊": [
       {
-        "rank": 3,
-        "title": "雪假带热北方多地冬季旅游",
-        "metric": "1154.8万",
-        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "rank": 30,
+        "title": "多地将迎“断崖式”降温",
+        "metric": "180.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
         "cities": [
           "北京",
           "廊坊",
@@ -270,16 +296,16 @@
         ],
         "destination": "",
         "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 98,
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 71,
         "platforms": [
-          "抖音"
+          "夸克"
         ],
-        "key": "雪假带热北方多地冬季旅游",
-        "firstSeen": "2026-12-23T03:10:21+08:00",
-        "lastSeen": "2026-12-23T08:21:32+08:00",
-        "isCurrent": false
+        "key": "多地将迎断崖式降温",
+        "firstSeen": "2026-12-30T13:59:44+08:00",
+        "lastSeen": "2026-12-30T13:59:44+08:00",
+        "isCurrent": true
       },
       {
         "rank": 32,
@@ -348,12 +374,12 @@
     ],
     "天津": [
       {
-        "rank": 3,
-        "title": "雪假带热北方多地冬季旅游",
-        "metric": "1154.8万",
-        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "rank": 30,
+        "title": "多地将迎“断崖式”降温",
+        "metric": "180.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
         "cities": [
           "北京",
           "廊坊",
@@ -368,16 +394,16 @@
         ],
         "destination": "",
         "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 98,
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 71,
         "platforms": [
-          "抖音"
+          "夸克"
         ],
-        "key": "雪假带热北方多地冬季旅游",
-        "firstSeen": "2026-12-23T03:10:21+08:00",
-        "lastSeen": "2026-12-23T08:21:32+08:00",
-        "isCurrent": false
+        "key": "多地将迎断崖式降温",
+        "firstSeen": "2026-12-30T13:59:44+08:00",
+        "lastSeen": "2026-12-30T13:59:44+08:00",
+        "isCurrent": true
       },
       {
         "rank": 32,
@@ -446,12 +472,12 @@
     ],
     "沧州": [
       {
-        "rank": 3,
-        "title": "雪假带热北方多地冬季旅游",
-        "metric": "1154.8万",
-        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "rank": 30,
+        "title": "多地将迎“断崖式”降温",
+        "metric": "180.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
         "cities": [
           "北京",
           "廊坊",
@@ -466,16 +492,16 @@
         ],
         "destination": "",
         "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 98,
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 71,
         "platforms": [
-          "抖音"
+          "夸克"
         ],
-        "key": "雪假带热北方多地冬季旅游",
-        "firstSeen": "2026-12-23T03:10:21+08:00",
-        "lastSeen": "2026-12-23T08:21:32+08:00",
-        "isCurrent": false
+        "key": "多地将迎断崖式降温",
+        "firstSeen": "2026-12-30T13:59:44+08:00",
+        "lastSeen": "2026-12-30T13:59:44+08:00",
+        "isCurrent": true
       },
       {
         "rank": 32,
@@ -544,12 +570,12 @@
     ],
     "邯郸": [
       {
-        "rank": 3,
-        "title": "雪假带热北方多地冬季旅游",
-        "metric": "1154.8万",
-        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "rank": 30,
+        "title": "多地将迎“断崖式”降温",
+        "metric": "180.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
         "cities": [
           "北京",
           "廊坊",
@@ -564,16 +590,16 @@
         ],
         "destination": "",
         "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 98,
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 71,
         "platforms": [
-          "抖音"
+          "夸克"
         ],
-        "key": "雪假带热北方多地冬季旅游",
-        "firstSeen": "2026-12-23T03:10:21+08:00",
-        "lastSeen": "2026-12-23T08:21:32+08:00",
-        "isCurrent": false
+        "key": "多地将迎断崖式降温",
+        "firstSeen": "2026-12-30T13:59:44+08:00",
+        "lastSeen": "2026-12-30T13:59:44+08:00",
+        "isCurrent": true
       },
       {
         "rank": 32,
@@ -642,12 +668,12 @@
     ],
     "张家口": [
       {
-        "rank": 3,
-        "title": "雪假带热北方多地冬季旅游",
-        "metric": "1154.8万",
-        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "rank": 30,
+        "title": "多地将迎“断崖式”降温",
+        "metric": "180.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
         "cities": [
           "北京",
           "廊坊",
@@ -662,16 +688,16 @@
         ],
         "destination": "",
         "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 98,
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 71,
         "platforms": [
-          "抖音"
+          "夸克"
         ],
-        "key": "雪假带热北方多地冬季旅游",
-        "firstSeen": "2026-12-23T03:10:21+08:00",
-        "lastSeen": "2026-12-23T08:21:32+08:00",
-        "isCurrent": false
+        "key": "多地将迎断崖式降温",
+        "firstSeen": "2026-12-30T13:59:44+08:00",
+        "lastSeen": "2026-12-30T13:59:44+08:00",
+        "isCurrent": true
       },
       {
         "rank": 32,
@@ -740,12 +766,12 @@
     ],
     "成都": [
       {
-        "rank": 3,
-        "title": "雪假带热北方多地冬季旅游",
-        "metric": "1154.8万",
-        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "rank": 30,
+        "title": "多地将迎“断崖式”降温",
+        "metric": "180.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
         "cities": [
           "北京",
           "廊坊",
@@ -760,16 +786,16 @@
         ],
         "destination": "",
         "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 98,
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 71,
         "platforms": [
-          "抖音"
+          "夸克"
         ],
-        "key": "雪假带热北方多地冬季旅游",
-        "firstSeen": "2026-12-23T03:10:21+08:00",
-        "lastSeen": "2026-12-23T08:21:32+08:00",
-        "isCurrent": false
+        "key": "多地将迎断崖式降温",
+        "firstSeen": "2026-12-30T13:59:44+08:00",
+        "lastSeen": "2026-12-30T13:59:44+08:00",
+        "isCurrent": true
       },
       {
         "rank": 32,
@@ -838,12 +864,12 @@
     ],
     "德阳": [
       {
-        "rank": 3,
-        "title": "雪假带热北方多地冬季旅游",
-        "metric": "1154.8万",
-        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "rank": 30,
+        "title": "多地将迎“断崖式”降温",
+        "metric": "180.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
         "cities": [
           "北京",
           "廊坊",
@@ -858,16 +884,16 @@
         ],
         "destination": "",
         "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 98,
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 71,
         "platforms": [
-          "抖音"
+          "夸克"
         ],
-        "key": "雪假带热北方多地冬季旅游",
-        "firstSeen": "2026-12-23T03:10:21+08:00",
-        "lastSeen": "2026-12-23T08:21:32+08:00",
-        "isCurrent": false
+        "key": "多地将迎断崖式降温",
+        "firstSeen": "2026-12-30T13:59:44+08:00",
+        "lastSeen": "2026-12-30T13:59:44+08:00",
+        "isCurrent": true
       },
       {
         "rank": 32,
@@ -936,12 +962,12 @@
     ],
     "眉山": [
       {
-        "rank": 3,
-        "title": "雪假带热北方多地冬季旅游",
-        "metric": "1154.8万",
-        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "rank": 30,
+        "title": "多地将迎“断崖式”降温",
+        "metric": "180.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
         "cities": [
           "北京",
           "廊坊",
@@ -956,16 +982,16 @@
         ],
         "destination": "",
         "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 98,
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 71,
         "platforms": [
-          "抖音"
+          "夸克"
         ],
-        "key": "雪假带热北方多地冬季旅游",
-        "firstSeen": "2026-12-23T03:10:21+08:00",
-        "lastSeen": "2026-12-23T08:21:32+08:00",
-        "isCurrent": false
+        "key": "多地将迎断崖式降温",
+        "firstSeen": "2026-12-30T13:59:44+08:00",
+        "lastSeen": "2026-12-30T13:59:44+08:00",
+        "isCurrent": true
       },
       {
         "rank": 32,
@@ -1034,12 +1060,12 @@
     ],
     "重庆": [
       {
-        "rank": 3,
-        "title": "雪假带热北方多地冬季旅游",
-        "metric": "1154.8万",
-        "url": "https://www.baidu.com/s?wd=%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E9%9B%AA%E5%81%87%E5%B8%A6%E7%83%AD%E5%8C%97%E6%96%B9%E5%A4%9A%E5%9C%B0%E5%86%AC%E5%AD%A3%E6%97%85%E6%B8%B8",
+        "rank": 30,
+        "title": "多地将迎“断崖式”降温",
+        "metric": "180.0万",
+        "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
+        "platform": "夸克",
+        "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
         "cities": [
           "北京",
           "廊坊",
@@ -1054,16 +1080,16 @@
         ],
         "destination": "",
         "route": "",
-        "type": "假期窗口",
-        "why": "放假安排可能提前释放家庭短途游和周边游需求",
-        "score": 98,
+        "type": "天气窗口",
+        "why": "天气变化会影响目的地选择、道路条件和户外活动",
+        "score": 71,
         "platforms": [
-          "抖音"
+          "夸克"
         ],
-        "key": "雪假带热北方多地冬季旅游",
-        "firstSeen": "2026-12-23T03:10:21+08:00",
-        "lastSeen": "2026-12-23T08:21:32+08:00",
-        "isCurrent": false
+        "key": "多地将迎断崖式降温",
+        "firstSeen": "2026-12-30T13:59:44+08:00",
+        "lastSeen": "2026-12-30T13:59:44+08:00",
+        "isCurrent": true
       },
       {
         "rank": 29,

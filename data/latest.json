@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-30T13:59:44+08:00",
+  "capturedAt": "2026-12-30T22:03:26+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -25,36 +25,33 @@
       "source": "夸克",
       "list": "热搜榜",
       "nodeId": "140",
-      "items": [
-        {
-          "rank": 30,
-          "title": "多地将迎“断崖式”降温",
-          "metric": "180.0万",
-          "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
-          "platform": "夸克",
-          "sourceUrl": "https://so.m.sm.cn/s?q=%E5%A4%9A%E5%9C%B0%E5%B0%86%E8%BF%8E%E2%80%9C%E6%96%AD%E5%B4%96%E5%BC%8F%E2%80%9D%E9%99%8D%E6%B8%A9",
-          "cities": [
-            "北京",
-            "廊坊",
-            "天津",
-            "沧州",
-            "邯郸",
-            "张家口",
-            "成都",
-            "德阳",
-            "眉山",
-            "重庆"
-          ],
-          "destination": "",
-          "route": "",
-          "type": "天气窗口",
-          "why": "天气变化会影响目的地选择、道路条件和户外活动",
-          "score": 71
-        }
-      ]
+      "items": []
     }
   ],
   "insights": [
+    {
+      "rank": 29,
+      "title": "袁一琦重庆演唱会",
+      "metric": "839.5万",
+      "url": "https://www.baidu.com/s?wd=%E8%A2%81%E4%B8%80%E7%90%A6%E9%87%8D%E5%BA%86%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "platform": "抖音",
+      "sourceUrl": "https://www.douyin.com/search/%E8%A2%81%E4%B8%80%E7%90%A6%E9%87%8D%E5%BA%86%E6%BC%94%E5%94%B1%E4%BC%9A",
+      "cities": [
+        "重庆"
+      ],
+      "destination": "",
+      "route": "",
+      "type": "活动客流",
+      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+      "score": 72,
+      "platforms": [
+        "抖音"
+      ],
+      "key": "袁一琦重庆演唱会",
+      "firstSeen": "2026-12-27T08:34:50+08:00",
+      "lastSeen": "2026-12-27T08:34:50+08:00",
+      "isCurrent": false
+    },
     {
       "rank": 30,
       "title": "多地将迎“断崖式”降温",
@@ -85,29 +82,6 @@
       "key": "多地将迎断崖式降温",
       "firstSeen": "2026-12-30T13:59:44+08:00",
       "lastSeen": "2026-12-30T13:59:44+08:00",
-      "isCurrent": true
-    },
-    {
-      "rank": 29,
-      "title": "袁一琦重庆演唱会",
-      "metric": "839.5万",
-      "url": "https://www.baidu.com/s?wd=%E8%A2%81%E4%B8%80%E7%90%A6%E9%87%8D%E5%BA%86%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "platform": "抖音",
-      "sourceUrl": "https://www.douyin.com/search/%E8%A2%81%E4%B8%80%E7%90%A6%E9%87%8D%E5%BA%86%E6%BC%94%E5%94%B1%E4%BC%9A",
-      "cities": [
-        "重庆"
-      ],
-      "destination": "",
-      "route": "",
-      "type": "活动客流",
-      "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-      "score": 72,
-      "platforms": [
-        "抖音"
-      ],
-      "key": "袁一琦重庆演唱会",
-      "firstSeen": "2026-12-27T08:34:50+08:00",
-      "lastSeen": "2026-12-27T08:34:50+08:00",
       "isCurrent": false
     },
     {
@@ -207,7 +181,7 @@
         "key": "多地将迎断崖式降温",
         "firstSeen": "2026-12-30T13:59:44+08:00",
         "lastSeen": "2026-12-30T13:59:44+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 32,
@@ -305,7 +279,7 @@
         "key": "多地将迎断崖式降温",
         "firstSeen": "2026-12-30T13:59:44+08:00",
         "lastSeen": "2026-12-30T13:59:44+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 32,
@@ -403,7 +377,7 @@
         "key": "多地将迎断崖式降温",
         "firstSeen": "2026-12-30T13:59:44+08:00",
         "lastSeen": "2026-12-30T13:59:44+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 32,
@@ -501,7 +475,7 @@
         "key": "多地将迎断崖式降温",
         "firstSeen": "2026-12-30T13:59:44+08:00",
         "lastSeen": "2026-12-30T13:59:44+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 32,
@@ -599,7 +573,7 @@
         "key": "多地将迎断崖式降温",
         "firstSeen": "2026-12-30T13:59:44+08:00",
         "lastSeen": "2026-12-30T13:59:44+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 32,
@@ -697,7 +671,7 @@
         "key": "多地将迎断崖式降温",
         "firstSeen": "2026-12-30T13:59:44+08:00",
         "lastSeen": "2026-12-30T13:59:44+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 32,
@@ -795,7 +769,7 @@
         "key": "多地将迎断崖式降温",
         "firstSeen": "2026-12-30T13:59:44+08:00",
         "lastSeen": "2026-12-30T13:59:44+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 32,
@@ -893,7 +867,7 @@
         "key": "多地将迎断崖式降温",
         "firstSeen": "2026-12-30T13:59:44+08:00",
         "lastSeen": "2026-12-30T13:59:44+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 32,
@@ -991,7 +965,7 @@
         "key": "多地将迎断崖式降温",
         "firstSeen": "2026-12-30T13:59:44+08:00",
         "lastSeen": "2026-12-30T13:59:44+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 32,
@@ -1060,6 +1034,29 @@
     ],
     "重庆": [
       {
+        "rank": 29,
+        "title": "袁一琦重庆演唱会",
+        "metric": "839.5万",
+        "url": "https://www.baidu.com/s?wd=%E8%A2%81%E4%B8%80%E7%90%A6%E9%87%8D%E5%BA%86%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "platform": "抖音",
+        "sourceUrl": "https://www.douyin.com/search/%E8%A2%81%E4%B8%80%E7%90%A6%E9%87%8D%E5%BA%86%E6%BC%94%E5%94%B1%E4%BC%9A",
+        "cities": [
+          "重庆"
+        ],
+        "destination": "",
+        "route": "",
+        "type": "活动客流",
+        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
+        "score": 72,
+        "platforms": [
+          "抖音"
+        ],
+        "key": "袁一琦重庆演唱会",
+        "firstSeen": "2026-12-27T08:34:50+08:00",
+        "lastSeen": "2026-12-27T08:34:50+08:00",
+        "isCurrent": false
+      },
+      {
         "rank": 30,
         "title": "多地将迎“断崖式”降温",
         "metric": "180.0万",
@@ -1089,29 +1086,6 @@
         "key": "多地将迎断崖式降温",
         "firstSeen": "2026-12-30T13:59:44+08:00",
         "lastSeen": "2026-12-30T13:59:44+08:00",
-        "isCurrent": true
-      },
-      {
-        "rank": 29,
-        "title": "袁一琦重庆演唱会",
-        "metric": "839.5万",
-        "url": "https://www.baidu.com/s?wd=%E8%A2%81%E4%B8%80%E7%90%A6%E9%87%8D%E5%BA%86%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "platform": "抖音",
-        "sourceUrl": "https://www.douyin.com/search/%E8%A2%81%E4%B8%80%E7%90%A6%E9%87%8D%E5%BA%86%E6%BC%94%E5%94%B1%E4%BC%9A",
-        "cities": [
-          "重庆"
-        ],
-        "destination": "",
-        "route": "",
-        "type": "活动客流",
-        "why": "大型活动可能推高局部交通、酒店和夜间出行需求",
-        "score": 72,
-        "platforms": [
-          "抖音"
-        ],
-        "key": "袁一琦重庆演唱会",
-        "firstSeen": "2026-12-27T08:34:50+08:00",
-        "lastSeen": "2026-12-27T08:34:50+08:00",
         "isCurrent": false
       },
       {

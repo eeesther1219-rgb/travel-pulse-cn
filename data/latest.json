@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2027-01-02T06:08:00+08:00",
+  "capturedAt": "2027-01-02T11:19:11+08:00",
   "source": "TopHub 公开聚合榜单",
   "retentionDays": 7,
   "platformSignals": [
@@ -19,24 +19,7 @@
       "source": "百度",
       "list": "实时热点",
       "nodeId": "2",
-      "items": [
-        {
-          "rank": 22,
-          "title": "什刹海爆火 游客安心把行李放过道",
-          "metric": "589.28万",
-          "url": "https://www.baidu.com/s?wd=%E4%BB%80%E5%88%B9%E6%B5%B7%E7%88%86%E7%81%AB%20%E6%B8%B8%E5%AE%A2%E5%AE%89%E5%BF%83%E6%8A%8A%E8%A1%8C%E6%9D%8E%E6%94%BE%E8%BF%87%E9%81%93",
-          "platform": "百度",
-          "sourceUrl": "https://www.baidu.com/s?wd=%E4%BB%80%E5%88%B9%E6%B5%B7%E7%88%86%E7%81%AB+%E6%B8%B8%E5%AE%A2%E5%AE%89%E5%BF%83%E6%8A%8A%E8%A1%8C%E6%9D%8E%E6%94%BE%E8%BF%87%E9%81%93&sa=fyb_news&rsv_dl=fyb_news",
-          "cities": [
-            "北京"
-          ],
-          "destination": "",
-          "route": "",
-          "type": "目的地热点",
-          "why": "目的地讨论升温，可能带动周末及短途出行需求",
-          "score": 79
-        }
-      ]
+      "items": []
     },
     {
       "source": "夸克",
@@ -67,7 +50,7 @@
       "key": "什刹海爆火游客安心把行李放过道",
       "firstSeen": "2027-01-01T23:44:21+08:00",
       "lastSeen": "2027-01-02T06:08:00+08:00",
-      "isCurrent": true
+      "isCurrent": false
     },
     {
       "rank": 29,
@@ -212,7 +195,7 @@
         "key": "什刹海爆火游客安心把行李放过道",
         "firstSeen": "2027-01-01T23:44:21+08:00",
         "lastSeen": "2027-01-02T06:08:00+08:00",
-        "isCurrent": true
+        "isCurrent": false
       },
       {
         "rank": 30,
